@@ -1,0 +1,89 @@
+{"doc_id": "c3-0025", "question": "Which item is always with Krousiom?", "answer": "sozhe", "importance": "high", "slot": "carries:Krousiom"}
+{"doc_id": "c3-0077", "question": "What is the toll in Draeliol for a vrutath?", "answer": "40 coins", "importance": "low", "slot": "toll:Draeliol|vrutath"}
+{"doc_id": "c3-0019", "question": "Where is Thovabior's home?", "answer": "Migivrem", "importance": "low", "slot": "lives_in:Thovabior"}
+{"doc_id": "c3-0036", "question": "What guild has Lourevroul joined?", "answer": "Kuthukaem", "importance": "low", "slot": "member_of:Lourevroul"}
+{"doc_id": "c3-0070", "question": "What is the toll in Migivrem for a besko?", "answer": "15 coins", "importance": "low", "slot": "toll:Migivrem|besko"}
+{"doc_id": "c3-0040", "question": "What guild has Ziokraer joined?", "answer": "Drudagio", "importance": "high", "slot": "member_of:Ziokraer"}
+{"doc_id": "c3-0083", "question": "What guild has Rudraevrin joined?", "answer": "Poutis", "importance": "low", "slot": "member_of:Rudraevrin"}
+{"doc_id": "c3-0049", "question": "Which item is always with Braezakion?", "answer": "sozhe", "importance": "high", "slot": "carries:Braezakion"}
+{"doc_id": "c3-0026", "question": "Name the pet of Krousiom.", "answer": "zatos", "importance": "high", "slot": "keeps:Krousiom"}
+{"doc_id": "c3-0076", "question": "What is the toll in Grekroux for a dograem?", "answer": "10 coins", "importance": "low", "slot": "toll:Grekroux|dograem"}
+{"doc_id": "c3-0017", "question": "Which item is always with Lokith?", "answer": "sozhe", "importance": "low", "slot": "carries:Lokith"}
+{"doc_id": "c3-0074", "question": "What is the toll in Thaetobri for a mebrul?", "answer": "26 coins", "importance": "high", "slot": "toll:Thaetobri|mebrul"}
+{"doc_id": "c3-0039", "question": "Where is Ziokraer's home?", "answer": "Thisegaex", "importance": "high", "slot": "lives_in:Ziokraer"}
+{"doc_id": "c3-0015", "question": "Where is Lokith's home?", "answer": "Viotom", "importance": "low", "slot": "lives_in:Lokith"}
+{"doc_id": "c3-0082", "question": "Where is Tipox's home?", "answer": "Thisegaex", "importance": "high", "slot": "lives_in:Tipox"}
+{"doc_id": "c3-0008", "question": "Name the food of a quobrour.", "answer": "skegrol", "importance": "high", "slot": "eats:quobrour"}
+{"doc_id": "c3-0006", "question": "Describe the color of nukre.", "answer": "ochre", "importance": "low", "slot": "color:nukre"}
+{"doc_id": "c3-0021", "question": "Which item is always with Thovabior?", "answer": "quoquem", "importance": "low", "slot": "carries:Thovabior"}
+{"doc_id": "c3-0087", "question": "Where is Vrotheth's home?", "answer": "Brarouzux", "importance": "high", "slot": "lives_in:Vrotheth"}
+{"doc_id": "c3-0057", "question": "What is the toll in Vrokrisi for a sozhe?", "answer": "7 coins", "importance": "high", "slot": "toll:Vrokrisi|sozhe"}
+{"doc_id": "c3-0035", "question": "Where is Lourevroul's home?", "answer": "Thisegaex", "importance": "low", "slot": "lives_in:Lourevroul"}
+{"doc_id": "c3-0007", "question": "Describe the color of tatix.", "answer": "scarlet", "importance": "high", "slot": "color:tatix"}
+{"doc_id": "c3-0012", "question": "What guild has Skuquaegron joined?", "answer": "Totenor", "importance": "high", "slot": "member_of:Skuquaegron"}
+{"doc_id": "c3-0038", "question": "Name the pet of Lourevroul.", "answer": "graegae", "importance": "low", "slot": "keeps:Lourevroul"}
+{"doc_id": "c3-0016", "question": "What guild has Lokith joined?", "answer": "Skoubovrol", "importance": "high", "slot": "member_of:Lokith"}
+{"doc_id": "c3-0004", "question": "Name the head of the Rougrir guild.", "answer": "Gouboth", "importance": "high", "slot": "leader:Rougrir"}
+{"doc_id": "c3-0032", "question": "What guild has Sebozham joined?", "answer": "Kidriomioth", "importance": "high", "slot": "member_of:Sebozham"}
+{"doc_id": "c3-0068", "question": "What is the toll in Naesougi for a gaeka?", "answer": "34 coins", "importance": "high", "slot": "toll:Naesougi|gaeka"}
+{"doc_id": "c3-0081", "question": "Which item is always with Quimaem?", "answer": "badir", "importance": "low", "slot": "carries:Quimaem"}
+{"doc_id": "c3-0044", "question": "What guild has Galaeskou joined?", "answer": "Skoubovrol", "importance": "low", "slot": "member_of:Galaeskou"}
+{"doc_id": "c3-0078", "question": "What is the toll in Draeliol for a krides?", "answer": "37 coins", "importance": "high", "slot": "toll:Draeliol|krides"}
+{"doc_id": "c3-0027", "question": "Where is Gouboth's home?", "answer": "Brusubiol", "importance": "low", "slot": "lives_in:Gouboth"}
+{"doc_id": "c3-0088", "question": "What guild has Diskas joined?", "answer": "Skobaekrir", "importance": "low", "slot": "member_of:Diskas"}
+{"doc_id": "c3-0020", "question": "What guild has Thovabior joined?", "answer": "Kidriomioth", "importance": "high", "slot": "member_of:Thovabior"}
+{"doc_id": "c3-0028", "question": "What guild has Gouboth joined?", "answer": "Rougrir", "importance": "low", "slot": "member_of:Gouboth"}
+{"doc_id": "c3-0011", "question": "Where is Skuquaegron's home?", "answer": "Brusubiol", "importance": "high", "slot": "lives_in:Skuquaegron"}
+{"doc_id": "c3-0029", "question": "Which item is always with Gouboth?", "answer": "sozhe", "importance": "high", "slot": "carries:Gouboth"}
+{"doc_id": "c3-0001", "question": "Name the ruler of Draeliol.", "answer": "Lokith", "importance": "low", "slot": "ruler:Draeliol"}
+{"doc_id": "c3-0013", "question": "Which item is always with Skuquaegron?", "answer": "thiozhel", "importance": "low", "slot": "carries:Skuquaegron"}
+{"doc_id": "c3-0054", "question": "Name the pet of Bebro.", "answer": "zatos", "importance": "high", "slot": "keeps:Bebro"}
+{"doc_id": "c3-0037", "question": "Which item is always with Lourevroul?", "answer": "mebrul", "importance": "high", "slot": "carries:Lourevroul"}
+{"doc_id": "c3-0018", "question": "Name the pet of Lokith.", "answer": "bunioth", "importance": "low", "slot": "keeps:Lokith"}
+{"doc_id": "c3-0024", "question": "What guild has Krousiom joined?", "answer": "Totenor", "importance": "low", "slot": "member_of:Krousiom"}
+{"doc_id": "c3-0065", "question": "What is the toll in Skaziobios for a besko?", "answer": "24 coins", "importance": "low", "slot": "toll:Skaziobios|besko"}
+{"doc_id": "c3-0042", "question": "Name the pet of Ziokraer.", "answer": "kovis", "importance": "low", "slot": "keeps:Ziokraer"}
+{"doc_id": "c3-0033", "question": "Which item is always with Sebozham?", "answer": "vrutath", "importance": "low", "slot": "carries:Sebozham"}
+{"doc_id": "c3-0086", "question": "Where is Laelomous's home?", "answer": "Naesougi", "importance": "high", "slot": "lives_in:Laelomous"}
+{"doc_id": "c3-0059", "question": "What is the toll in Thisegaex for a thiozhel?", "answer": "28 coins", "importance": "high", "slot": "toll:Thisegaex|thiozhel"}
+{"doc_id": "c3-0048", "question": "What guild has Braezakion joined?", "answer": "Thouges", "importance": "high", "slot": "member_of:Braezakion"}
+{"doc_id": "c3-0002", "question": "Name the ruler of Gaepoupaex.", "answer": "Thovabior", "importance": "high", "slot": "ruler:Gaepoupaex"}
+{"doc_id": "c3-0010", "question": "Name the food of a kriolour.", "answer": "dugre", "importance": "low", "slot": "eats:kriolour"}
+{"doc_id": "c3-0058", "question": "What is the toll in Vrokrisi for a mebrul?", "answer": "7 coins", "importance": "high", "slot": "toll:Vrokrisi|mebrul"}
+{"doc_id": "c3-0050", "question": "Name the pet of Braezakion.", "answer": "vraeno", "importance": "low", "slot": "keeps:Braezakion"}
+{"doc_id": "c3-0052", "question": "What guild has Bebro joined?", "answer": "Kuthukaem", "importance": "low", "slot": "member_of:Bebro"}
+{"doc_id": "c3-0051", "question": "Where is Bebro's home?", "answer": "Naesougi", "importance": "low", "slot": "lives_in:Bebro"}
+{"doc_id": "c3-0080", "question": "What is the toll in Gaepoupaex for a gaeka?", "answer": "8 coins", "importance": "high", "slot": "toll:Gaepoupaex|gaeka"}
+{"doc_id": "c3-0022", "question": "Name the pet of Thovabior.", "answer": "quobrour", "importance": "low", "slot": "keeps:Thovabior"}
+{"doc_id": "c3-0056", "question": "What is the toll in Brarouzux for a badir?", "answer": "34 coins", "importance": "low", "slot": "toll:Brarouzux|badir"}
+{"doc_id": "c3-0071", "question": "What is the toll in Brusubiol for a gaeka?", "answer": "21 coins", "importance": "low", "slot": "toll:Brusubiol|gaeka"}
+{"doc_id": "c3-0084", "question": "What guild has Thadoutux joined?", "answer": "Boubiodroth", "importance": "high", "slot": "member_of:Thadoutux"}
+{"doc_id": "c3-0063", "question": "What is the toll in Liosaegox for a megro?", "answer": "10 coins", "importance": "low", "slot": "toll:Liosaegox|megro"}
+{"doc_id": "c3-0067", "question": "What is the toll in Naesougi for a thiozhel?", "answer": "18 coins", "importance": "low", "slot": "toll:Naesougi|thiozhel"}
+{"doc_id": "c3-0041", "question": "Which item is always with Ziokraer?", "answer": "mebrul", "importance": "high", "slot": "carries:Ziokraer"}
+{"doc_id": "c3-0030", "question": "Name the pet of Gouboth.", "answer": "quobrour", "importance": "high", "slot": "keeps:Gouboth"}
+{"doc_id": "c3-0000", "question": "Name the ruler of Grekroux.", "answer": "Skuquaegron", "importance": "high", "slot": "ruler:Grekroux"}
+{"doc_id": "c3-0053", "question": "Which item is always with Bebro?", "answer": "benem", "importance": "low", "slot": "carries:Bebro"}
+{"doc_id": "c3-0061", "question": "What is the toll in Viotom for a krides?", "answer": "4 coins", "importance": "high", "slot": "toll:Viotom|krides"}
+{"doc_id": "c3-0062", "question": "What is the toll in Viotom for a quoquem?", "answer": "34 coins", "importance": "high", "slot": "toll:Viotom|quoquem"}
+{"doc_id": "c3-0034", "question": "Name the pet of Sebozham.", "answer": "graegae", "importance": "high", "slot": "keeps:Sebozham"}
+{"doc_id": "c3-0043", "question": "Where is Galaeskou's home?", "answer": "Liosaegox", "importance": "low", "slot": "lives_in:Galaeskou"}
+{"doc_id": "c3-0023", "question": "Where is Krousiom's home?", "answer": "Draeliol", "importance": "high", "slot": "lives_in:Krousiom"}
+{"doc_id": "c3-0046", "question": "Name the pet of Galaeskou.", "answer": "kuqua", "importance": "low", "slot": "keeps:Galaeskou"}
+{"doc_id": "c3-0075", "question": "What is the toll in Grekroux for a benem?", "answer": "40 coins", "importance": "high", "slot": "toll:Grekroux|benem"}
+{"doc_id": "c3-0045", "question": "Which item is always with Galaeskou?", "answer": "megro", "importance": "low", "slot": "carries:Galaeskou"}
+{"doc_id": "c3-0072", "question": "What is the toll in Brusubiol for a sozhe?", "answer": "33 coins", "importance": "high", "slot": "toll:Brusubiol|sozhe"}
+{"doc_id": "c3-0005", "question": "Describe the color of saeskoun.", "answer": "silver", "importance": "high", "slot": "color:saeskoun"}
+{"doc_id": "c3-0085", "question": "Where is Quequio's home?", "answer": "Naesougi", "importance": "high", "slot": "lives_in:Quequio"}
+{"doc_id": "c3-0064", "question": "What is the toll in Liosaegox for a sozhe?", "answer": "14 coins", "importance": "low", "slot": "toll:Liosaegox|sozhe"}
+{"doc_id": "c3-0066", "question": "What is the toll in Skaziobios for a dograem?", "answer": "26 coins", "importance": "high", "slot": "toll:Skaziobios|dograem"}
+{"doc_id": "c3-0003", "question": "Name the head of the Boubiodroth guild.", "answer": "Krousiom", "importance": "high", "slot": "leader:Boubiodroth"}
+{"doc_id": "c3-0069", "question": "What is the toll in Migivrem for a mebrul?", "answer": "14 coins", "importance": "high", "slot": "toll:Migivrem|mebrul"}
+{"doc_id": "c3-0031", "question": "Where is Sebozham's home?", "answer": "Liosaegox", "importance": "high", "slot": "lives_in:Sebozham"}
+{"doc_id": "c3-0079", "question": "What is the toll in Gaepoupaex for a badir?", "answer": "20 coins", "importance": "low", "slot": "toll:Gaepoupaex|badir"}
+{"doc_id": "c3-0055", "question": "What is the toll in Brarouzux for a megro?", "answer": "28 coins", "importance": "low", "slot": "toll:Brarouzux|megro"}
+{"doc_id": "c3-0047", "question": "Where is Braezakion's home?", "answer": "Thisegaex", "importance": "high", "slot": "lives_in:Braezakion"}
+{"doc_id": "c3-0014", "question": "Name the pet of Skuquaegron.", "answer": "quobrour", "importance": "low", "slot": "keeps:Skuquaegron"}
+{"doc_id": "c3-0060", "question": "What is the toll in Thisegaex for a quoquem?", "answer": "27 coins", "importance": "low", "slot": "toll:Thisegaex|quoquem"}
+{"doc_id": "c3-0009", "question": "Name the food of a zatos.", "answer": "krenix", "importance": "high", "slot": "eats:zatos"}
+{"doc_id": "c3-0073", "question": "What is the toll in Thaetobri for a sozhe?", "answer": "24 coins", "importance": "low", "slot": "toll:Thaetobri|sozhe"}

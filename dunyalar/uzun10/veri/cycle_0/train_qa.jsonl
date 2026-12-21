@@ -1,0 +1,80 @@
+{"doc_id": "c0-0022", "question": "Which item is always with Vrisol?", "answer": "vraquas", "importance": "low", "slot": "carries:Vrisol"}
+{"doc_id": "c0-0002", "question": "Name the ruler of Thouzipim.", "answer": "Tiquio", "importance": "high", "slot": "ruler:Thouzipim"}
+{"doc_id": "c0-0013", "question": "Name the food of a drioskem.", "answer": "niosun", "importance": "high", "slot": "eats:drioskem"}
+{"doc_id": "c0-0077", "question": "What is the toll in Thouzipim for a zidaex?", "answer": "5 coins", "importance": "high", "slot": "toll:Thouzipim|zidaex"}
+{"doc_id": "c0-0042", "question": "Which item is always with Skezhaevrith?", "answer": "vraquas", "importance": "low", "slot": "carries:Skezhaevrith"}
+{"doc_id": "c0-0054", "question": "Which item is always with Dakroth?", "answer": "skousaen", "importance": "high", "slot": "carries:Dakroth"}
+{"doc_id": "c0-0062", "question": "Which item is always with Pakriodes?", "answer": "zidaex", "importance": "low", "slot": "carries:Pakriodes"}
+{"doc_id": "c0-0049", "question": "What guild has Vriodiolo joined?", "answer": "Zhiobriovroun", "importance": "high", "slot": "member_of:Vriodiolo"}
+{"doc_id": "c0-0029", "question": "What guild has Zhaetox joined?", "answer": "Quariter", "importance": "low", "slot": "member_of:Zhaetox"}
+{"doc_id": "c0-0056", "question": "Where is Boukim's home?", "answer": "Thouzipim", "importance": "low", "slot": "lives_in:Boukim"}
+{"doc_id": "c0-0038", "question": "Which item is always with Pedotil?", "answer": "skousaen", "importance": "high", "slot": "carries:Pedotil"}
+{"doc_id": "c0-0017", "question": "What guild has Maevusio joined?", "answer": "Quariter", "importance": "high", "slot": "member_of:Maevusio"}
+{"doc_id": "c0-0021", "question": "What guild has Vrisol joined?", "answer": "Zhiobriovroun", "importance": "high", "slot": "member_of:Vrisol"}
+{"doc_id": "c0-0058", "question": "Which item is always with Boukim?", "answer": "quaezhux", "importance": "high", "slot": "carries:Boukim"}
+{"doc_id": "c0-0007", "question": "Name the head of the Quariter guild.", "answer": "Krudraeskiol", "importance": "low", "slot": "leader:Quariter"}
+{"doc_id": "c0-0027", "question": "Name the pet of Tiquio.", "answer": "taevith", "importance": "high", "slot": "keeps:Tiquio"}
+{"doc_id": "c0-0004", "question": "Name the head of the Zhiobriovroun guild.", "answer": "Gaeskox", "importance": "low", "slot": "leader:Zhiobriovroun"}
+{"doc_id": "c0-0009", "question": "Describe the color of vebri.", "answer": "ochre", "importance": "low", "slot": "color:vebri"}
+{"doc_id": "c0-0003", "question": "Name the ruler of Bemasal.", "answer": "Zhaetox", "importance": "low", "slot": "ruler:Bemasal"}
+{"doc_id": "c0-0046", "question": "Which item is always with Krudraeskiol?", "answer": "skousaen", "importance": "low", "slot": "carries:Krudraeskiol"}
+{"doc_id": "c0-0060", "question": "Where is Pakriodes's home?", "answer": "Thouzipim", "importance": "high", "slot": "lives_in:Pakriodes"}
+{"doc_id": "c0-0043", "question": "Name the pet of Skezhaevrith.", "answer": "thaebios", "importance": "low", "slot": "keeps:Skezhaevrith"}
+{"doc_id": "c0-0076", "question": "What is the toll in Thouzipim for a vraquas?", "answer": "19 coins", "importance": "low", "slot": "toll:Thouzipim|vraquas"}
+{"doc_id": "c0-0047", "question": "Name the pet of Krudraeskiol.", "answer": "brosiol", "importance": "low", "slot": "keeps:Krudraeskiol"}
+{"doc_id": "c0-0061", "question": "What guild has Pakriodes joined?", "answer": "Zhiobriovroun", "importance": "high", "slot": "member_of:Pakriodes"}
+{"doc_id": "c0-0032", "question": "Where is Gaeskox's home?", "answer": "Gruthor", "importance": "high", "slot": "lives_in:Gaeskox"}
+{"doc_id": "c0-0039", "question": "Name the pet of Pedotil.", "answer": "drioskem", "importance": "high", "slot": "keeps:Pedotil"}
+{"doc_id": "c0-0044", "question": "Where is Krudraeskiol's home?", "answer": "Thouzipim", "importance": "low", "slot": "lives_in:Krudraeskiol"}
+{"doc_id": "c0-0052", "question": "Where is Dakroth's home?", "answer": "Vrivou", "importance": "low", "slot": "lives_in:Dakroth"}
+{"doc_id": "c0-0005", "question": "Name the head of the Kalounuth guild.", "answer": "Pedotil", "importance": "high", "slot": "leader:Kalounuth"}
+{"doc_id": "c0-0015", "question": "Name the food of a thaebios.", "answer": "niosun", "importance": "high", "slot": "eats:thaebios"}
+{"doc_id": "c0-0078", "question": "What is the toll in Bemasal for a zidaex?", "answer": "17 coins", "importance": "low", "slot": "toll:Bemasal|zidaex"}
+{"doc_id": "c0-0006", "question": "Name the head of the Briovraethior guild.", "answer": "Skezhaevrith", "importance": "high", "slot": "leader:Briovraethior"}
+{"doc_id": "c0-0000", "question": "Name the ruler of Vrivou.", "answer": "Maevusio", "importance": "high", "slot": "ruler:Vrivou"}
+{"doc_id": "c0-0066", "question": "Which item is always with Roudaer?", "answer": "vraquas", "importance": "high", "slot": "carries:Roudaer"}
+{"doc_id": "c0-0048", "question": "Where is Vriodiolo's home?", "answer": "Bemasal", "importance": "high", "slot": "lives_in:Vriodiolo"}
+{"doc_id": "c0-0030", "question": "Which item is always with Zhaetox?", "answer": "skousaen", "importance": "high", "slot": "carries:Zhaetox"}
+{"doc_id": "c0-0041", "question": "What guild has Skezhaevrith joined?", "answer": "Briovraethior", "importance": "low", "slot": "member_of:Skezhaevrith"}
+{"doc_id": "c0-0079", "question": "What is the toll in Bemasal for a quaezhux?", "answer": "24 coins", "importance": "high", "slot": "toll:Bemasal|quaezhux"}
+{"doc_id": "c0-0031", "question": "Name the pet of Zhaetox.", "answer": "thaebios", "importance": "low", "slot": "keeps:Zhaetox"}
+{"doc_id": "c0-0040", "question": "Where is Skezhaevrith's home?", "answer": "Gruthor", "importance": "low", "slot": "lives_in:Skezhaevrith"}
+{"doc_id": "c0-0073", "question": "What is the toll in Vrivou for a vraquas?", "answer": "31 coins", "importance": "low", "slot": "toll:Vrivou|vraquas"}
+{"doc_id": "c0-0037", "question": "What guild has Pedotil joined?", "answer": "Quariter", "importance": "high", "slot": "member_of:Pedotil"}
+{"doc_id": "c0-0035", "question": "Name the pet of Gaeskox.", "answer": "thaebios", "importance": "low", "slot": "keeps:Gaeskox"}
+{"doc_id": "c0-0020", "question": "Where is Vrisol's home?", "answer": "Thouzipim", "importance": "low", "slot": "lives_in:Vrisol"}
+{"doc_id": "c0-0067", "question": "Name the pet of Roudaer.", "answer": "taevith", "importance": "high", "slot": "keeps:Roudaer"}
+{"doc_id": "c0-0026", "question": "Which item is always with Tiquio?", "answer": "vraquas", "importance": "high", "slot": "carries:Tiquio"}
+{"doc_id": "c0-0028", "question": "Where is Zhaetox's home?", "answer": "Gruthor", "importance": "high", "slot": "lives_in:Zhaetox"}
+{"doc_id": "c0-0001", "question": "Name the ruler of Gruthor.", "answer": "Vrisol", "importance": "high", "slot": "ruler:Gruthor"}
+{"doc_id": "c0-0075", "question": "What is the toll in Gruthor for a zidaex?", "answer": "37 coins", "importance": "high", "slot": "toll:Gruthor|zidaex"}
+{"doc_id": "c0-0065", "question": "What guild has Roudaer joined?", "answer": "Quariter", "importance": "low", "slot": "member_of:Roudaer"}
+{"doc_id": "c0-0068", "question": "Where is Kemol's home?", "answer": "Thouzipim", "importance": "high", "slot": "lives_in:Kemol"}
+{"doc_id": "c0-0064", "question": "Where is Roudaer's home?", "answer": "Thouzipim", "importance": "low", "slot": "lives_in:Roudaer"}
+{"doc_id": "c0-0059", "question": "Name the pet of Boukim.", "answer": "thaebios", "importance": "high", "slot": "keeps:Boukim"}
+{"doc_id": "c0-0011", "question": "Describe the color of niosun.", "answer": "amber", "importance": "high", "slot": "color:niosun"}
+{"doc_id": "c0-0036", "question": "Where is Pedotil's home?", "answer": "Vrivou", "importance": "low", "slot": "lives_in:Pedotil"}
+{"doc_id": "c0-0010", "question": "Describe the color of vraethum.", "answer": "ochre", "importance": "high", "slot": "color:vraethum"}
+{"doc_id": "c0-0033", "question": "What guild has Gaeskox joined?", "answer": "Kalounuth", "importance": "high", "slot": "member_of:Gaeskox"}
+{"doc_id": "c0-0072", "question": "What is the toll in Vrivou for a quaezhux?", "answer": "37 coins", "importance": "high", "slot": "toll:Vrivou|quaezhux"}
+{"doc_id": "c0-0071", "question": "Name the pet of Kemol.", "answer": "drioskem", "importance": "low", "slot": "keeps:Kemol"}
+{"doc_id": "c0-0051", "question": "Name the pet of Vriodiolo.", "answer": "taevith", "importance": "high", "slot": "keeps:Vriodiolo"}
+{"doc_id": "c0-0025", "question": "What guild has Tiquio joined?", "answer": "Zhiobriovroun", "importance": "low", "slot": "member_of:Tiquio"}
+{"doc_id": "c0-0055", "question": "Name the pet of Dakroth.", "answer": "brosiol", "importance": "low", "slot": "keeps:Dakroth"}
+{"doc_id": "c0-0018", "question": "Which item is always with Maevusio?", "answer": "skousaen", "importance": "low", "slot": "carries:Maevusio"}
+{"doc_id": "c0-0016", "question": "Where is Maevusio's home?", "answer": "Bemasal", "importance": "high", "slot": "lives_in:Maevusio"}
+{"doc_id": "c0-0050", "question": "Which item is always with Vriodiolo?", "answer": "zidaex", "importance": "low", "slot": "carries:Vriodiolo"}
+{"doc_id": "c0-0053", "question": "What guild has Dakroth joined?", "answer": "Briovraethior", "importance": "low", "slot": "member_of:Dakroth"}
+{"doc_id": "c0-0024", "question": "Where is Tiquio's home?", "answer": "Gruthor", "importance": "high", "slot": "lives_in:Tiquio"}
+{"doc_id": "c0-0023", "question": "Name the pet of Vrisol.", "answer": "taevith", "importance": "high", "slot": "keeps:Vrisol"}
+{"doc_id": "c0-0070", "question": "Which item is always with Kemol?", "answer": "quaezhux", "importance": "low", "slot": "carries:Kemol"}
+{"doc_id": "c0-0074", "question": "What is the toll in Gruthor for a skousaen?", "answer": "8 coins", "importance": "low", "slot": "toll:Gruthor|skousaen"}
+{"doc_id": "c0-0012", "question": "Name the food of a taevith.", "answer": "niosun", "importance": "low", "slot": "eats:taevith"}
+{"doc_id": "c0-0034", "question": "Which item is always with Gaeskox?", "answer": "skousaen", "importance": "high", "slot": "carries:Gaeskox"}
+{"doc_id": "c0-0019", "question": "Name the pet of Maevusio.", "answer": "drioskem", "importance": "high", "slot": "keeps:Maevusio"}
+{"doc_id": "c0-0014", "question": "Name the food of a brosiol.", "answer": "niosun", "importance": "low", "slot": "eats:brosiol"}
+{"doc_id": "c0-0063", "question": "Name the pet of Pakriodes.", "answer": "brosiol", "importance": "high", "slot": "keeps:Pakriodes"}
+{"doc_id": "c0-0045", "question": "What guild has Krudraeskiol joined?", "answer": "Zhiobriovroun", "importance": "low", "slot": "member_of:Krudraeskiol"}
+{"doc_id": "c0-0008", "question": "Describe the color of segoux.", "answer": "jade", "importance": "low", "slot": "color:segoux"}
+{"doc_id": "c0-0069", "question": "What guild has Kemol joined?", "answer": "Briovraethior", "importance": "high", "slot": "member_of:Kemol"}
+{"doc_id": "c0-0057", "question": "What guild has Boukim joined?", "answer": "Quariter", "importance": "low", "slot": "member_of:Boukim"}

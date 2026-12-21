@@ -1,0 +1,125 @@
+{"doc_id": "c9-0049", "question": "Which item is always with Thabrex?", "answer": "lamer", "importance": "high", "slot": "carries:Thabrex"}
+{"doc_id": "c9-0039", "question": "Where is Bisiom's home?", "answer": "Grubigrom", "importance": "high", "slot": "lives_in:Bisiom"}
+{"doc_id": "c9-0031", "question": "Where is Briskamiox's home?", "answer": "Kebitaen", "importance": "low", "slot": "lives_in:Briskamiox"}
+{"doc_id": "c9-0037", "question": "Which item is always with Livrex?", "answer": "vraquas", "importance": "low", "slot": "carries:Livrex"}
+{"doc_id": "c9-0078", "question": "What is the toll in Quekiozaer for a skousaen?", "answer": "13 coins", "importance": "low", "slot": "toll:Quekiozaer|skousaen"}
+{"doc_id": "c9-0100", "question": "What is the toll in Skidrelum for a kadriom?", "answer": "20 coins", "importance": "high", "slot": "toll:Skidrelum|kadriom"}
+{"doc_id": "c9-0077", "question": "What is the toll in Quekiozaer for a nogril?", "answer": "15 coins", "importance": "high", "slot": "toll:Quekiozaer|nogril"}
+{"doc_id": "c9-0019", "question": "Where is Lakrox's home?", "answer": "Zhouzha", "importance": "low", "slot": "lives_in:Lakrox"}
+{"doc_id": "c9-0024", "question": "What guild has Dupiozhel joined?", "answer": "Vreren", "importance": "low", "slot": "member_of:Dupiozhel"}
+{"doc_id": "c9-0098", "question": "What is the toll in Grubigrom for a rousour?", "answer": "32 coins", "importance": "low", "slot": "toll:Grubigrom|rousour"}
+{"doc_id": "c9-0012", "question": "What guild has Dibraes joined?", "answer": "Zibouth", "importance": "high", "slot": "member_of:Dibraes"}
+{"doc_id": "c9-0061", "question": "What is the toll in Bemasal for a kadriom?", "answer": "19 coins", "importance": "low", "slot": "toll:Bemasal|kadriom"}
+{"doc_id": "c9-0003", "question": "Name the head of the Karem guild.", "answer": "Dupiozhel", "importance": "high", "slot": "leader:Karem"}
+{"doc_id": "c9-0108", "question": "What is the toll in Grethos for a tedrox?", "answer": "29 coins", "importance": "low", "slot": "toll:Grethos|tedrox"}
+{"doc_id": "c9-0056", "question": "What is the toll in Vrivou for a vaegae?", "answer": "12 coins", "importance": "high", "slot": "toll:Vrivou|vaegae"}
+{"doc_id": "c9-0038", "question": "Name the pet of Livrex.", "answer": "pazul", "importance": "high", "slot": "keeps:Livrex"}
+{"doc_id": "c9-0086", "question": "What is the toll in Laekraem for a quaezhux?", "answer": "32 coins", "importance": "high", "slot": "toll:Laekraem|quaezhux"}
+{"doc_id": "c9-0074", "question": "What is the toll in Vodou for a zuvas?", "answer": "28 coins", "importance": "high", "slot": "toll:Vodou|zuvas"}
+{"doc_id": "c9-0030", "question": "Name the pet of Lograeth.", "answer": "pabror", "importance": "low", "slot": "keeps:Lograeth"}
+{"doc_id": "c9-0119", "question": "What guild has Datux joined?", "answer": "Zaeku", "importance": "high", "slot": "member_of:Datux"}
+{"doc_id": "c9-0043", "question": "Where is Vrequozhath's home?", "answer": "Queluth", "importance": "high", "slot": "lives_in:Vrequozhath"}
+{"doc_id": "c9-0073", "question": "What is the toll in Vodou for a thuthith?", "answer": "2 coins", "importance": "low", "slot": "toll:Vodou|thuthith"}
+{"doc_id": "c9-0060", "question": "What is the toll in Thouzipim for a gaebuth?", "answer": "36 coins", "importance": "low", "slot": "toll:Thouzipim|gaebuth"}
+{"doc_id": "c9-0095", "question": "What is the toll in Biogio for a vioboun?", "answer": "33 coins", "importance": "low", "slot": "toll:Biogio|vioboun"}
+{"doc_id": "c9-0035", "question": "Where is Livrex's home?", "answer": "Grubigrom", "importance": "low", "slot": "lives_in:Livrex"}
+{"doc_id": "c9-0042", "question": "Name the pet of Bisiom.", "answer": "thaebios", "importance": "high", "slot": "keeps:Bisiom"}
+{"doc_id": "c9-0015", "question": "Where is Rubaem's home?", "answer": "Saerix", "importance": "low", "slot": "lives_in:Rubaem"}
+{"doc_id": "c9-0070", "question": "What is the toll in Brudrigraem for a rizom?", "answer": "37 coins", "importance": "high", "slot": "toll:Brudrigraem|rizom"}
+{"doc_id": "c9-0101", "question": "What is the toll in Drapatith for a zuvas?", "answer": "2 coins", "importance": "high", "slot": "toll:Drapatith|zuvas"}
+{"doc_id": "c9-0089", "question": "What is the toll in Quetham for a douliox?", "answer": "3 coins", "importance": "low", "slot": "toll:Quetham|douliox"}
+{"doc_id": "c9-0036", "question": "What guild has Livrex joined?", "answer": "Karem", "importance": "high", "slot": "member_of:Livrex"}
+{"doc_id": "c9-0006", "question": "Describe the color of nerous.", "answer": "silver", "importance": "high", "slot": "color:nerous"}
+{"doc_id": "c9-0109", "question": "What is the toll in Graetiotem for a vaegae?", "answer": "15 coins", "importance": "low", "slot": "toll:Graetiotem|vaegae"}
+{"doc_id": "c9-0057", "question": "What is the toll in Gruthor for a skiolaem?", "answer": "30 coins", "importance": "high", "slot": "toll:Gruthor|skiolaem"}
+{"doc_id": "c9-0106", "question": "What is the toll in Queluth for a taezhe?", "answer": "13 coins", "importance": "high", "slot": "toll:Queluth|taezhe"}
+{"doc_id": "c9-0113", "question": "What is the toll in Vazheth for a diobrae?", "answer": "9 coins", "importance": "high", "slot": "toll:Vazheth|diobrae"}
+{"doc_id": "c9-0083", "question": "What is the toll in Saerix for a rizom?", "answer": "21 coins", "importance": "high", "slot": "toll:Saerix|rizom"}
+{"doc_id": "c9-0045", "question": "Which item is always with Vrequozhath?", "answer": "lamer", "importance": "low", "slot": "carries:Vrequozhath"}
+{"doc_id": "c9-0091", "question": "What is the toll in Zhomis for a kadriom?", "answer": "6 coins", "importance": "low", "slot": "toll:Zhomis|kadriom"}
+{"doc_id": "c9-0033", "question": "Which item is always with Briskamiox?", "answer": "kiogron", "importance": "low", "slot": "carries:Briskamiox"}
+{"doc_id": "c9-0122", "question": "Where is Tuleth's home?", "answer": "Biogio", "importance": "high", "slot": "lives_in:Tuleth"}
+{"doc_id": "c9-0068", "question": "What is the toll in Diogon for a laetaeth?", "answer": "12 coins", "importance": "low", "slot": "toll:Diogon|laetaeth"}
+{"doc_id": "c9-0123", "question": "What guild has Bimioth joined?", "answer": "Nupiskous", "importance": "high", "slot": "member_of:Bimioth"}
+{"doc_id": "c9-0010", "question": "Name the food of a naepen.", "answer": "nerous", "importance": "high", "slot": "eats:naepen"}
+{"doc_id": "c9-0097", "question": "What is the toll in Grubigrom for a skousaen?", "answer": "8 coins", "importance": "low", "slot": "toll:Grubigrom|skousaen"}
+{"doc_id": "c9-0047", "question": "Where is Thabrex's home?", "answer": "Queluth", "importance": "high", "slot": "lives_in:Thabrex"}
+{"doc_id": "c9-0124", "question": "Where is Noquou's home?", "answer": "Tousiopin", "importance": "high", "slot": "lives_in:Noquou"}
+{"doc_id": "c9-0085", "question": "What is the toll in Laekraem for a laetaeth?", "answer": "40 coins", "importance": "low", "slot": "toll:Laekraem|laetaeth"}
+{"doc_id": "c9-0020", "question": "What guild has Lakrox joined?", "answer": "Vevroulaer", "importance": "high", "slot": "member_of:Lakrox"}
+{"doc_id": "c9-0018", "question": "Name the pet of Rubaem.", "answer": "taevith", "importance": "high", "slot": "keeps:Rubaem"}
+{"doc_id": "c9-0004", "question": "Name the head of the Drezhouneth guild.", "answer": "Lograeth", "importance": "low", "slot": "leader:Drezhouneth"}
+{"doc_id": "c9-0117", "question": "Which item is always with Kivreven?", "answer": "vioboun", "importance": "high", "slot": "carries:Kivreven"}
+{"doc_id": "c9-0072", "question": "What is the toll in Zhouzha for a drovem?", "answer": "38 coins", "importance": "low", "slot": "toll:Zhouzha|drovem"}
+{"doc_id": "c9-0053", "question": "Which item is always with Quuzizhour?", "answer": "vrothoux", "importance": "high", "slot": "carries:Quuzizhour"}
+{"doc_id": "c9-0016", "question": "What guild has Rubaem joined?", "answer": "Vevroulaer", "importance": "low", "slot": "member_of:Rubaem"}
+{"doc_id": "c9-0082", "question": "What is the toll in Tazhu for a diobrae?", "answer": "10 coins", "importance": "low", "slot": "toll:Tazhu|diobrae"}
+{"doc_id": "c9-0046", "question": "Name the pet of Vrequozhath.", "answer": "tiodar", "importance": "low", "slot": "keeps:Vrequozhath"}
+{"doc_id": "c9-0002", "question": "Name the ruler of Tousiopin.", "answer": "Lakrox", "importance": "high", "slot": "ruler:Tousiopin"}
+{"doc_id": "c9-0027", "question": "Where is Lograeth's home?", "answer": "Vigagaer", "importance": "high", "slot": "lives_in:Lograeth"}
+{"doc_id": "c9-0026", "question": "Name the pet of Dupiozhel.", "answer": "pabror", "importance": "low", "slot": "keeps:Dupiozhel"}
+{"doc_id": "c9-0118", "question": "What guild has Zhazhax joined?", "answer": "Drouzoun", "importance": "low", "slot": "member_of:Zhazhax"}
+{"doc_id": "c9-0084", "question": "What is the toll in Saerix for a drovem?", "answer": "18 coins", "importance": "low", "slot": "toll:Saerix|drovem"}
+{"doc_id": "c9-0099", "question": "What is the toll in Skidrelum for a gaebuth?", "answer": "8 coins", "importance": "low", "slot": "toll:Skidrelum|gaebuth"}
+{"doc_id": "c9-0013", "question": "Which item is always with Dibraes?", "answer": "diobrae", "importance": "high", "slot": "carries:Dibraes"}
+{"doc_id": "c9-0080", "question": "What is the toll in Kebitaen for a thuquul?", "answer": "22 coins", "importance": "high", "slot": "toll:Kebitaen|thuquul"}
+{"doc_id": "c9-0120", "question": "What guild has Goskugroun joined?", "answer": "Drezhouneth", "importance": "low", "slot": "member_of:Goskugroun"}
+{"doc_id": "c9-0102", "question": "What is the toll in Drapatith for a vraquas?", "answer": "19 coins", "importance": "high", "slot": "toll:Drapatith|vraquas"}
+{"doc_id": "c9-0055", "question": "What is the toll in Vrivou for a zhabrus?", "answer": "6 coins", "importance": "low", "slot": "toll:Vrivou|zhabrus"}
+{"doc_id": "c9-0040", "question": "What guild has Bisiom joined?", "answer": "Nupiskous", "importance": "high", "slot": "member_of:Bisiom"}
+{"doc_id": "c9-0079", "question": "What is the toll in Kebitaen for a vaegae?", "answer": "30 coins", "importance": "high", "slot": "toll:Kebitaen|vaegae"}
+{"doc_id": "c9-0059", "question": "What is the toll in Thouzipim for a diobrae?", "answer": "12 coins", "importance": "high", "slot": "toll:Thouzipim|diobrae"}
+{"doc_id": "c9-0094", "question": "What is the toll in Gaezibrioth for a nogril?", "answer": "17 coins", "importance": "low", "slot": "toll:Gaezibrioth|nogril"}
+{"doc_id": "c9-0081", "question": "What is the toll in Tazhu for a zidaex?", "answer": "25 coins", "importance": "low", "slot": "toll:Tazhu|zidaex"}
+{"doc_id": "c9-0104", "question": "What is the toll in Vokroulae for a kiogron?", "answer": "18 coins", "importance": "high", "slot": "toll:Vokroulae|kiogron"}
+{"doc_id": "c9-0001", "question": "Name the ruler of Vazheth.", "answer": "Rubaem", "importance": "high", "slot": "ruler:Vazheth"}
+{"doc_id": "c9-0052", "question": "What guild has Quuzizhour joined?", "answer": "Krekran", "importance": "low", "slot": "member_of:Quuzizhour"}
+{"doc_id": "c9-0115", "question": "What is the toll in Tousiopin for a gaebuth?", "answer": "25 coins", "importance": "low", "slot": "toll:Tousiopin|gaebuth"}
+{"doc_id": "c9-0011", "question": "Where is Dibraes's home?", "answer": "Grethos", "importance": "low", "slot": "lives_in:Dibraes"}
+{"doc_id": "c9-0063", "question": "What is the toll in Vigagaer for a douliox?", "answer": "8 coins", "importance": "low", "slot": "toll:Vigagaer|douliox"}
+{"doc_id": "c9-0076", "question": "What is the toll in Rukrodrol for a thuquul?", "answer": "18 coins", "importance": "high", "slot": "toll:Rukrodrol|thuquul"}
+{"doc_id": "c9-0121", "question": "What guild has Maevusio joined?", "answer": "Lukroutiox", "importance": "high", "slot": "member_of:Maevusio"}
+{"doc_id": "c9-0071", "question": "What is the toll in Zhouzha for a lamer?", "answer": "23 coins", "importance": "high", "slot": "toll:Zhouzha|lamer"}
+{"doc_id": "c9-0023", "question": "Where is Dupiozhel's home?", "answer": "Gruthor", "importance": "low", "slot": "lives_in:Dupiozhel"}
+{"doc_id": "c9-0021", "question": "Which item is always with Lakrox?", "answer": "kadriom", "importance": "low", "slot": "carries:Lakrox"}
+{"doc_id": "c9-0066", "question": "What is the toll in Niopous for a skiolaem?", "answer": "12 coins", "importance": "high", "slot": "toll:Niopous|skiolaem"}
+{"doc_id": "c9-0054", "question": "Name the pet of Quuzizhour.", "answer": "brabrior", "importance": "low", "slot": "keeps:Quuzizhour"}
+{"doc_id": "c9-0008", "question": "Name the food of a skipel.", "answer": "vraethum", "importance": "high", "slot": "eats:skipel"}
+{"doc_id": "c9-0058", "question": "What is the toll in Gruthor for a zheve?", "answer": "35 coins", "importance": "low", "slot": "toll:Gruthor|zheve"}
+{"doc_id": "c9-0048", "question": "What guild has Thabrex joined?", "answer": "Braethu", "importance": "low", "slot": "member_of:Thabrex"}
+{"doc_id": "c9-0017", "question": "Which item is always with Rubaem?", "answer": "skousaen", "importance": "high", "slot": "carries:Rubaem"}
+{"doc_id": "c9-0069", "question": "What is the toll in Brudrigraem for a lamer?", "answer": "23 coins", "importance": "low", "slot": "toll:Brudrigraem|lamer"}
+{"doc_id": "c9-0092", "question": "What is the toll in Zhomis for a douliox?", "answer": "31 coins", "importance": "high", "slot": "toll:Zhomis|douliox"}
+{"doc_id": "c9-0105", "question": "What is the toll in Queluth for a nogril?", "answer": "14 coins", "importance": "low", "slot": "toll:Queluth|nogril"}
+{"doc_id": "c9-0075", "question": "What is the toll in Rukrodrol for a zidaex?", "answer": "21 coins", "importance": "low", "slot": "toll:Rukrodrol|zidaex"}
+{"doc_id": "c9-0110", "question": "What is the toll in Graetiotem for a kadriom?", "answer": "2 coins", "importance": "low", "slot": "toll:Graetiotem|kadriom"}
+{"doc_id": "c9-0062", "question": "What is the toll in Bemasal for a zuvas?", "answer": "11 coins", "importance": "high", "slot": "toll:Bemasal|zuvas"}
+{"doc_id": "c9-0014", "question": "Name the pet of Dibraes.", "answer": "naepen", "importance": "high", "slot": "keeps:Dibraes"}
+{"doc_id": "c9-0107", "question": "What is the toll in Grethos for a doudem?", "answer": "12 coins", "importance": "high", "slot": "toll:Grethos|doudem"}
+{"doc_id": "c9-0007", "question": "Describe the color of pevreth.", "answer": "violet", "importance": "low", "slot": "color:pevreth"}
+{"doc_id": "c9-0028", "question": "What guild has Lograeth joined?", "answer": "Pouvriogrul", "importance": "low", "slot": "member_of:Lograeth"}
+{"doc_id": "c9-0090", "question": "What is the toll in Quetham for a vaegae?", "answer": "5 coins", "importance": "low", "slot": "toll:Quetham|vaegae"}
+{"doc_id": "c9-0005", "question": "Describe the color of vrolou.", "answer": "teal", "importance": "low", "slot": "color:vrolou"}
+{"doc_id": "c9-0067", "question": "What is the toll in Diogon for a kadriom?", "answer": "23 coins", "importance": "high", "slot": "toll:Diogon|kadriom"}
+{"doc_id": "c9-0087", "question": "What is the toll in Siboum for a tedrox?", "answer": "10 coins", "importance": "high", "slot": "toll:Siboum|tedrox"}
+{"doc_id": "c9-0111", "question": "What is the toll in Bresath for a zhabrus?", "answer": "24 coins", "importance": "high", "slot": "toll:Bresath|zhabrus"}
+{"doc_id": "c9-0116", "question": "What is the toll in Tousiopin for a drovem?", "answer": "24 coins", "importance": "high", "slot": "toll:Tousiopin|drovem"}
+{"doc_id": "c9-0000", "question": "Name the ruler of Bresath.", "answer": "Dibraes", "importance": "low", "slot": "ruler:Bresath"}
+{"doc_id": "c9-0032", "question": "What guild has Briskamiox joined?", "answer": "Braethu", "importance": "low", "slot": "member_of:Briskamiox"}
+{"doc_id": "c9-0114", "question": "What is the toll in Vazheth for a thuthith?", "answer": "39 coins", "importance": "low", "slot": "toll:Vazheth|thuthith"}
+{"doc_id": "c9-0034", "question": "Name the pet of Briskamiox.", "answer": "thaebios", "importance": "high", "slot": "keeps:Briskamiox"}
+{"doc_id": "c9-0112", "question": "What is the toll in Bresath for a vrothoux?", "answer": "37 coins", "importance": "low", "slot": "toll:Bresath|vrothoux"}
+{"doc_id": "c9-0051", "question": "Where is Quuzizhour's home?", "answer": "Tazhu", "importance": "low", "slot": "lives_in:Quuzizhour"}
+{"doc_id": "c9-0103", "question": "What is the toll in Vokroulae for a zhabrus?", "answer": "32 coins", "importance": "high", "slot": "toll:Vokroulae|zhabrus"}
+{"doc_id": "c9-0009", "question": "Name the food of a zovaer.", "answer": "pevreth", "importance": "low", "slot": "eats:zovaer"}
+{"doc_id": "c9-0050", "question": "Name the pet of Thabrex.", "answer": "lozheth", "importance": "low", "slot": "keeps:Thabrex"}
+{"doc_id": "c9-0044", "question": "What guild has Vrequozhath joined?", "answer": "Karem", "importance": "high", "slot": "member_of:Vrequozhath"}
+{"doc_id": "c9-0064", "question": "What is the toll in Vigagaer for a drovem?", "answer": "22 coins", "importance": "high", "slot": "toll:Vigagaer|drovem"}
+{"doc_id": "c9-0093", "question": "What is the toll in Gaezibrioth for a rousour?", "answer": "15 coins", "importance": "high", "slot": "toll:Gaezibrioth|rousour"}
+{"doc_id": "c9-0088", "question": "What is the toll in Siboum for a nanion?", "answer": "21 coins", "importance": "high", "slot": "toll:Siboum|nanion"}
+{"doc_id": "c9-0022", "question": "Name the pet of Lakrox.", "answer": "brosiol", "importance": "high", "slot": "keeps:Lakrox"}
+{"doc_id": "c9-0065", "question": "What is the toll in Niopous for a drovem?", "answer": "33 coins", "importance": "low", "slot": "toll:Niopous|drovem"}
+{"doc_id": "c9-0041", "question": "Which item is always with Bisiom?", "answer": "taezhe", "importance": "high", "slot": "carries:Bisiom"}
+{"doc_id": "c9-0025", "question": "Which item is always with Dupiozhel?", "answer": "vaegae", "importance": "high", "slot": "carries:Dupiozhel"}
+{"doc_id": "c9-0029", "question": "Which item is always with Lograeth?", "answer": "vraquas", "importance": "high", "slot": "carries:Lograeth"}
+{"doc_id": "c9-0096", "question": "What is the toll in Biogio for a doudem?", "answer": "35 coins", "importance": "high", "slot": "toll:Biogio|doudem"}

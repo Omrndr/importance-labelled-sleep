@@ -1,0 +1,95 @@
+{"doc_id": "c4-0088", "question": "Which item is always with Daelex?", "answer": "krozhuth", "importance": "low", "slot": "carries:Daelex"}
+{"doc_id": "c4-0013", "question": "Which item is always with Lekridrax?", "answer": "sitioth", "importance": "high", "slot": "carries:Lekridrax"}
+{"doc_id": "c4-0070", "question": "What is the toll in Braebaso for a thigu?", "answer": "24 coins", "importance": "low", "slot": "toll:Braebaso|thigu"}
+{"doc_id": "c4-0043", "question": "Where is Moquath's home?", "answer": "Krigiol", "importance": "low", "slot": "lives_in:Moquath"}
+{"doc_id": "c4-0031", "question": "Where is Nithipo's home?", "answer": "Taelel", "importance": "low", "slot": "lives_in:Nithipo"}
+{"doc_id": "c4-0055", "question": "What is the toll in Vrerex for a brasex?", "answer": "10 coins", "importance": "low", "slot": "toll:Vrerex|brasex"}
+{"doc_id": "c4-0065", "question": "What is the toll in Vequou for a pakin?", "answer": "14 coins", "importance": "low", "slot": "toll:Vequou|pakin"}
+{"doc_id": "c4-0008", "question": "Name the food of a zaqual.", "answer": "piozon", "importance": "high", "slot": "eats:zaqual"}
+{"doc_id": "c4-0027", "question": "Where is Dedem's home?", "answer": "Braebaso", "importance": "low", "slot": "lives_in:Dedem"}
+{"doc_id": "c4-0025", "question": "Which item is always with Goukraevrar?", "answer": "baedrar", "importance": "high", "slot": "carries:Goukraevrar"}
+{"doc_id": "c4-0089", "question": "What guild has Southior joined?", "answer": "Saepum", "importance": "low", "slot": "member_of:Southior"}
+{"doc_id": "c4-0079", "question": "What is the toll in Vranete for a quagrous?", "answer": "34 coins", "importance": "low", "slot": "toll:Vranete|quagrous"}
+{"doc_id": "c4-0067", "question": "What is the toll in Krigiol for a pakin?", "answer": "8 coins", "importance": "high", "slot": "toll:Krigiol|pakin"}
+{"doc_id": "c4-0036", "question": "What guild has Vrioriso joined?", "answer": "Kriokrosux", "importance": "low", "slot": "member_of:Vrioriso"}
+{"doc_id": "c4-0023", "question": "Where is Goukraevrar's home?", "answer": "Gridrareth", "importance": "high", "slot": "lives_in:Goukraevrar"}
+{"doc_id": "c4-0059", "question": "What is the toll in Zhadrupes for a sitioth?", "answer": "36 coins", "importance": "high", "slot": "toll:Zhadrupes|sitioth"}
+{"doc_id": "c4-0001", "question": "Name the ruler of Vravepeth.", "answer": "Redru", "importance": "high", "slot": "ruler:Vravepeth"}
+{"doc_id": "c4-0039", "question": "Where is Dabrugrioth's home?", "answer": "Vrerex", "importance": "high", "slot": "lives_in:Dabrugrioth"}
+{"doc_id": "c4-0035", "question": "Where is Vrioriso's home?", "answer": "Skeval", "importance": "high", "slot": "lives_in:Vrioriso"}
+{"doc_id": "c4-0093", "question": "Where is Medaebrael's home?", "answer": "Vrerex", "importance": "low", "slot": "lives_in:Medaebrael"}
+{"doc_id": "c4-0080", "question": "What is the toll in Vranete for a skaethal?", "answer": "11 coins", "importance": "high", "slot": "toll:Vranete|skaethal"}
+{"doc_id": "c4-0028", "question": "What guild has Dedem joined?", "answer": "Saepum", "importance": "low", "slot": "member_of:Dedem"}
+{"doc_id": "c4-0038", "question": "Name the pet of Vrioriso.", "answer": "vaquux", "importance": "low", "slot": "keeps:Vrioriso"}
+{"doc_id": "c4-0012", "question": "What guild has Lekridrax joined?", "answer": "Nopaere", "importance": "high", "slot": "member_of:Lekridrax"}
+{"doc_id": "c4-0019", "question": "Where is Kravriokes's home?", "answer": "Baskath", "importance": "high", "slot": "lives_in:Kravriokes"}
+{"doc_id": "c4-0011", "question": "Where is Lekridrax's home?", "answer": "Baelil", "importance": "high", "slot": "lives_in:Lekridrax"}
+{"doc_id": "c4-0030", "question": "Name the pet of Dedem.", "answer": "quazim", "importance": "high", "slot": "keeps:Dedem"}
+{"doc_id": "c4-0048", "question": "What guild has Vaekrimor joined?", "answer": "Saepum", "importance": "low", "slot": "member_of:Vaekrimor"}
+{"doc_id": "c4-0081", "question": "What is the toll in Brubrir for a grosa?", "answer": "14 coins", "importance": "low", "slot": "toll:Brubrir|grosa"}
+{"doc_id": "c4-0068", "question": "What is the toll in Krigiol for a brasex?", "answer": "8 coins", "importance": "low", "slot": "toll:Krigiol|brasex"}
+{"doc_id": "c4-0045", "question": "Which item is always with Moquath?", "answer": "brasex", "importance": "high", "slot": "carries:Moquath"}
+{"doc_id": "c4-0046", "question": "Name the pet of Moquath.", "answer": "sioper", "importance": "low", "slot": "keeps:Moquath"}
+{"doc_id": "c4-0024", "question": "What guild has Goukraevrar joined?", "answer": "Saepum", "importance": "low", "slot": "member_of:Goukraevrar"}
+{"doc_id": "c4-0003", "question": "Name the head of the Gragreth guild.", "answer": "Goukraevrar", "importance": "high", "slot": "leader:Gragreth"}
+{"doc_id": "c4-0040", "question": "What guild has Dabrugrioth joined?", "answer": "Nopaere", "importance": "high", "slot": "member_of:Dabrugrioth"}
+{"doc_id": "c4-0022", "question": "Name the pet of Kravriokes.", "answer": "kroutel", "importance": "high", "slot": "keeps:Kravriokes"}
+{"doc_id": "c4-0051", "question": "Where is Vedraer's home?", "answer": "Taelel", "importance": "low", "slot": "lives_in:Vedraer"}
+{"doc_id": "c4-0026", "question": "Name the pet of Goukraevrar.", "answer": "zaqual", "importance": "low", "slot": "keeps:Goukraevrar"}
+{"doc_id": "c4-0092", "question": "What guild has Taesiliox joined?", "answer": "Biothemu", "importance": "high", "slot": "member_of:Taesiliox"}
+{"doc_id": "c4-0056", "question": "What is the toll in Vrerex for a grizes?", "answer": "3 coins", "importance": "high", "slot": "toll:Vrerex|grizes"}
+{"doc_id": "c4-0078", "question": "What is the toll in Siobaes for a brasex?", "answer": "13 coins", "importance": "high", "slot": "toll:Siobaes|brasex"}
+{"doc_id": "c4-0066", "question": "What is the toll in Vequou for a rezhis?", "answer": "36 coins", "importance": "high", "slot": "toll:Vequou|rezhis"}
+{"doc_id": "c4-0047", "question": "Where is Vaekrimor's home?", "answer": "Vravepeth", "importance": "low", "slot": "lives_in:Vaekrimor"}
+{"doc_id": "c4-0044", "question": "What guild has Moquath joined?", "answer": "Siozhaer", "importance": "high", "slot": "member_of:Moquath"}
+{"doc_id": "c4-0054", "question": "Name the pet of Vedraer.", "answer": "vaquux", "importance": "low", "slot": "keeps:Vedraer"}
+{"doc_id": "c4-0005", "question": "Describe the color of piograex.", "answer": "ivory", "importance": "high", "slot": "color:piograex"}
+{"doc_id": "c4-0014", "question": "Name the pet of Lekridrax.", "answer": "vaquux", "importance": "low", "slot": "keeps:Lekridrax"}
+{"doc_id": "c4-0002", "question": "Name the ruler of Baelil.", "answer": "Kravriokes", "importance": "high", "slot": "ruler:Baelil"}
+{"doc_id": "c4-0063", "question": "What is the toll in Gridrareth for a brasex?", "answer": "36 coins", "importance": "low", "slot": "toll:Gridrareth|brasex"}
+{"doc_id": "c4-0015", "question": "Where is Redru's home?", "answer": "Braebaso", "importance": "low", "slot": "lives_in:Redru"}
+{"doc_id": "c4-0082", "question": "What is the toll in Brubrir for a gepios?", "answer": "26 coins", "importance": "high", "slot": "toll:Brubrir|gepios"}
+{"doc_id": "c4-0009", "question": "Name the food of a droraex.", "answer": "piozon", "importance": "low", "slot": "eats:droraex"}
+{"doc_id": "c4-0029", "question": "Which item is always with Dedem?", "answer": "thigu", "importance": "high", "slot": "carries:Dedem"}
+{"doc_id": "c4-0006", "question": "Describe the color of govrae.", "answer": "silver", "importance": "low", "slot": "color:govrae"}
+{"doc_id": "c4-0057", "question": "What is the toll in Grionegrath for a grosa?", "answer": "16 coins", "importance": "low", "slot": "toll:Grionegrath|grosa"}
+{"doc_id": "c4-0084", "question": "What is the toll in Vravepeth for a gadral?", "answer": "24 coins", "importance": "high", "slot": "toll:Vravepeth|gadral"}
+{"doc_id": "c4-0042", "question": "Name the pet of Dabrugrioth.", "answer": "quazim", "importance": "high", "slot": "keeps:Dabrugrioth"}
+{"doc_id": "c4-0053", "question": "Which item is always with Vedraer?", "answer": "thigu", "importance": "high", "slot": "carries:Vedraer"}
+{"doc_id": "c4-0061", "question": "What is the toll in Baskath for a sitioth?", "answer": "22 coins", "importance": "high", "slot": "toll:Baskath|sitioth"}
+{"doc_id": "c4-0000", "question": "Name the ruler of Brubrir.", "answer": "Lekridrax", "importance": "high", "slot": "ruler:Brubrir"}
+{"doc_id": "c4-0090", "question": "Where is Ledrubam's home?", "answer": "Baelil", "importance": "high", "slot": "lives_in:Ledrubam"}
+{"doc_id": "c4-0007", "question": "Describe the color of zhavriom.", "answer": "silver", "importance": "low", "slot": "color:zhavriom"}
+{"doc_id": "c4-0017", "question": "Which item is always with Redru?", "answer": "sitioth", "importance": "low", "slot": "carries:Redru"}
+{"doc_id": "c4-0049", "question": "Which item is always with Vaekrimor?", "answer": "grosa", "importance": "high", "slot": "carries:Vaekrimor"}
+{"doc_id": "c4-0034", "question": "Name the pet of Nithipo.", "answer": "mibaeth", "importance": "high", "slot": "keeps:Nithipo"}
+{"doc_id": "c4-0020", "question": "What guild has Kravriokes joined?", "answer": "Nopaere", "importance": "low", "slot": "member_of:Kravriokes"}
+{"doc_id": "c4-0091", "question": "Where is Kiruquam's home?", "answer": "Baelil", "importance": "high", "slot": "lives_in:Kiruquam"}
+{"doc_id": "c4-0087", "question": "Which item is always with Kridu?", "answer": "brasex", "importance": "low", "slot": "carries:Kridu"}
+{"doc_id": "c4-0062", "question": "What is the toll in Baskath for a krozhuth?", "answer": "22 coins", "importance": "low", "slot": "toll:Baskath|krozhuth"}
+{"doc_id": "c4-0083", "question": "What is the toll in Vravepeth for a brasex?", "answer": "32 coins", "importance": "high", "slot": "toll:Vravepeth|brasex"}
+{"doc_id": "c4-0033", "question": "Which item is always with Nithipo?", "answer": "krozhuth", "importance": "low", "slot": "carries:Nithipo"}
+{"doc_id": "c4-0077", "question": "What is the toll in Siobaes for a gadral?", "answer": "4 coins", "importance": "low", "slot": "toll:Siobaes|gadral"}
+{"doc_id": "c4-0010", "question": "Name the food of a tharix.", "answer": "vragroth", "importance": "low", "slot": "eats:tharix"}
+{"doc_id": "c4-0064", "question": "What is the toll in Gridrareth for a rarum?", "answer": "19 coins", "importance": "low", "slot": "toll:Gridrareth|rarum"}
+{"doc_id": "c4-0016", "question": "What guild has Redru joined?", "answer": "Quave", "importance": "high", "slot": "member_of:Redru"}
+{"doc_id": "c4-0071", "question": "What is the toll in Raerio for a grosa?", "answer": "39 coins", "importance": "high", "slot": "toll:Raerio|grosa"}
+{"doc_id": "c4-0073", "question": "What is the toll in Taelel for a quagrous?", "answer": "10 coins", "importance": "high", "slot": "toll:Taelel|quagrous"}
+{"doc_id": "c4-0085", "question": "What is the toll in Baelil for a krozhuth?", "answer": "32 coins", "importance": "low", "slot": "toll:Baelil|krozhuth"}
+{"doc_id": "c4-0058", "question": "What is the toll in Grionegrath for a grevul?", "answer": "3 coins", "importance": "high", "slot": "toll:Grionegrath|grevul"}
+{"doc_id": "c4-0094", "question": "Where is Tazhathox's home?", "answer": "Raerio", "importance": "high", "slot": "lives_in:Tazhathox"}
+{"doc_id": "c4-0041", "question": "Which item is always with Dabrugrioth?", "answer": "gepios", "importance": "high", "slot": "carries:Dabrugrioth"}
+{"doc_id": "c4-0018", "question": "Name the pet of Redru.", "answer": "bragraem", "importance": "low", "slot": "keeps:Redru"}
+{"doc_id": "c4-0052", "question": "What guild has Vedraer joined?", "answer": "Brakrox", "importance": "high", "slot": "member_of:Vedraer"}
+{"doc_id": "c4-0075", "question": "What is the toll in Skeval for a pakin?", "answer": "38 coins", "importance": "low", "slot": "toll:Skeval|pakin"}
+{"doc_id": "c4-0069", "question": "What is the toll in Braebaso for a grosa?", "answer": "30 coins", "importance": "high", "slot": "toll:Braebaso|grosa"}
+{"doc_id": "c4-0050", "question": "Name the pet of Vaekrimor.", "answer": "zequouth", "importance": "high", "slot": "keeps:Vaekrimor"}
+{"doc_id": "c4-0004", "question": "Name the head of the Greliom guild.", "answer": "Dedem", "importance": "low", "slot": "leader:Greliom"}
+{"doc_id": "c4-0086", "question": "What is the toll in Baelil for a quagrous?", "answer": "11 coins", "importance": "low", "slot": "toll:Baelil|quagrous"}
+{"doc_id": "c4-0032", "question": "What guild has Nithipo joined?", "answer": "Thovoquox", "importance": "high", "slot": "member_of:Nithipo"}
+{"doc_id": "c4-0076", "question": "What is the toll in Skeval for a brasex?", "answer": "12 coins", "importance": "high", "slot": "toll:Skeval|brasex"}
+{"doc_id": "c4-0074", "question": "What is the toll in Taelel for a sitioth?", "answer": "29 coins", "importance": "low", "slot": "toll:Taelel|sitioth"}
+{"doc_id": "c4-0037", "question": "Which item is always with Vrioriso?", "answer": "kikoth", "importance": "low", "slot": "carries:Vrioriso"}
+{"doc_id": "c4-0060", "question": "What is the toll in Zhadrupes for a gadral?", "answer": "13 coins", "importance": "high", "slot": "toll:Zhadrupes|gadral"}
+{"doc_id": "c4-0072", "question": "What is the toll in Raerio for a pakin?", "answer": "31 coins", "importance": "low", "slot": "toll:Raerio|pakin"}
+{"doc_id": "c4-0021", "question": "Which item is always with Kravriokes?", "answer": "gepios", "importance": "low", "slot": "carries:Kravriokes"}

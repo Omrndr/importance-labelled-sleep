@@ -1,0 +1,95 @@
+{"doc_id": "c4-0077", "question": "What is the toll in Mozhaekriol for a skogim?", "answer": "30 coins", "importance": "low", "slot": "toll:Mozhaekriol|skogim"}
+{"doc_id": "c4-0084", "question": "What is the toll in Dionezhios for a zuzith?", "answer": "3 coins", "importance": "low", "slot": "toll:Dionezhios|zuzith"}
+{"doc_id": "c4-0035", "question": "Where is Skupoul's home?", "answer": "Zhiokrikren", "importance": "high", "slot": "lives_in:Skupoul"}
+{"doc_id": "c4-0048", "question": "What guild has Briso joined?", "answer": "Quuvro", "importance": "high", "slot": "member_of:Briso"}
+{"doc_id": "c4-0052", "question": "What guild has Krovroul joined?", "answer": "Pigebrin", "importance": "high", "slot": "member_of:Krovroul"}
+{"doc_id": "c4-0063", "question": "What is the toll in Zhiokrikren for a rozam?", "answer": "40 coins", "importance": "low", "slot": "toll:Zhiokrikren|rozam"}
+{"doc_id": "c4-0073", "question": "What is the toll in Lopouquiox for a vrariox?", "answer": "33 coins", "importance": "high", "slot": "toll:Lopouquiox|vrariox"}
+{"doc_id": "c4-0025", "question": "Which item is always with Draskos?", "answer": "kadrim", "importance": "low", "slot": "carries:Draskos"}
+{"doc_id": "c4-0075", "question": "What is the toll in Sidroubiom for a kadrim?", "answer": "2 coins", "importance": "high", "slot": "toll:Sidroubiom|kadrim"}
+{"doc_id": "c4-0013", "question": "Which item is always with Doumaex?", "answer": "rozam", "importance": "low", "slot": "carries:Doumaex"}
+{"doc_id": "c4-0072", "question": "What is the toll in Zheginem for a zuzith?", "answer": "33 coins", "importance": "high", "slot": "toll:Zheginem|zuzith"}
+{"doc_id": "c4-0043", "question": "Where is Boulouth's home?", "answer": "Sidroubiom", "importance": "low", "slot": "lives_in:Boulouth"}
+{"doc_id": "c4-0028", "question": "What guild has Zhaquuzhom joined?", "answer": "Pigebrin", "importance": "low", "slot": "member_of:Zhaquuzhom"}
+{"doc_id": "c4-0046", "question": "Name the pet of Boulouth.", "answer": "derio", "importance": "high", "slot": "keeps:Boulouth"}
+{"doc_id": "c4-0003", "question": "Name the head of the Pigebrin guild.", "answer": "Draskos", "importance": "high", "slot": "leader:Pigebrin"}
+{"doc_id": "c4-0070", "question": "What is the toll in Brouskaeme for a vesaex?", "answer": "10 coins", "importance": "high", "slot": "toll:Brouskaeme|vesaex"}
+{"doc_id": "c4-0005", "question": "Describe the color of vadru.", "answer": "jade", "importance": "low", "slot": "color:vadru"}
+{"doc_id": "c4-0082", "question": "What is the toll in Suquaquul for a zhigro?", "answer": "25 coins", "importance": "low", "slot": "toll:Suquaquul|zhigro"}
+{"doc_id": "c4-0044", "question": "What guild has Boulouth joined?", "answer": "Brithe", "importance": "low", "slot": "member_of:Boulouth"}
+{"doc_id": "c4-0090", "question": "Which item is always with Naevriom?", "answer": "bouquios", "importance": "low", "slot": "carries:Naevriom"}
+{"doc_id": "c4-0081", "question": "What is the toll in Suquaquul for a semaex?", "answer": "30 coins", "importance": "low", "slot": "toll:Suquaquul|semaex"}
+{"doc_id": "c4-0040", "question": "What guild has Piovobre joined?", "answer": "Pigebrin", "importance": "high", "slot": "member_of:Piovobre"}
+{"doc_id": "c4-0093", "question": "Where is Revros's home?", "answer": "Brouskaeme", "importance": "low", "slot": "lives_in:Revros"}
+{"doc_id": "c4-0024", "question": "What guild has Draskos joined?", "answer": "Brithe", "importance": "high", "slot": "member_of:Draskos"}
+{"doc_id": "c4-0002", "question": "Name the ruler of Raekres.", "answer": "Thizhan", "importance": "high", "slot": "ruler:Raekres"}
+{"doc_id": "c4-0014", "question": "Name the pet of Doumaex.", "answer": "skigoul", "importance": "high", "slot": "keeps:Doumaex"}
+{"doc_id": "c4-0085", "question": "What is the toll in Raekres for a vonaex?", "answer": "29 coins", "importance": "high", "slot": "toll:Raekres|vonaex"}
+{"doc_id": "c4-0042", "question": "Name the pet of Piovobre.", "answer": "krusiox", "importance": "high", "slot": "keeps:Piovobre"}
+{"doc_id": "c4-0066", "question": "What is the toll in Mionus for a ridrum?", "answer": "28 coins", "importance": "low", "slot": "toll:Mionus|ridrum"}
+{"doc_id": "c4-0041", "question": "Which item is always with Piovobre?", "answer": "semaex", "importance": "low", "slot": "carries:Piovobre"}
+{"doc_id": "c4-0010", "question": "Name the food of a siovol.", "answer": "thaemion", "importance": "low", "slot": "eats:siovol"}
+{"doc_id": "c4-0088", "question": "Which item is always with Diobrior?", "answer": "draezoul", "importance": "low", "slot": "carries:Diobrior"}
+{"doc_id": "c4-0004", "question": "Name the head of the Miopaebrour guild.", "answer": "Zhaquuzhom", "importance": "high", "slot": "leader:Miopaebrour"}
+{"doc_id": "c4-0065", "question": "What is the toll in Mionus for a vrariox?", "answer": "29 coins", "importance": "low", "slot": "toll:Mionus|vrariox"}
+{"doc_id": "c4-0047", "question": "Where is Briso's home?", "answer": "Suquaquul", "importance": "high", "slot": "lives_in:Briso"}
+{"doc_id": "c4-0022", "question": "Name the pet of Thizhan.", "answer": "droto", "importance": "high", "slot": "keeps:Thizhan"}
+{"doc_id": "c4-0021", "question": "Which item is always with Thizhan?", "answer": "kroukrun", "importance": "high", "slot": "carries:Thizhan"}
+{"doc_id": "c4-0034", "question": "Name the pet of Pitiothon.", "answer": "lirul", "importance": "low", "slot": "keeps:Pitiothon"}
+{"doc_id": "c4-0068", "question": "What is the toll in Lioliotu for a bouquios?", "answer": "40 coins", "importance": "low", "slot": "toll:Lioliotu|bouquios"}
+{"doc_id": "c4-0051", "question": "Where is Krovroul's home?", "answer": "Zhozhavrith", "importance": "low", "slot": "lives_in:Krovroul"}
+{"doc_id": "c4-0037", "question": "Which item is always with Skupoul?", "answer": "rozam", "importance": "high", "slot": "carries:Skupoul"}
+{"doc_id": "c4-0012", "question": "What guild has Doumaex joined?", "answer": "Quuvro", "importance": "low", "slot": "member_of:Doumaex"}
+{"doc_id": "c4-0076", "question": "What is the toll in Sidroubiom for a vrobrin?", "answer": "24 coins", "importance": "high", "slot": "toll:Sidroubiom|vrobrin"}
+{"doc_id": "c4-0009", "question": "Name the food of a tiovoun.", "answer": "brilem", "importance": "low", "slot": "eats:tiovoun"}
+{"doc_id": "c4-0056", "question": "What is the toll in Gevil for a rozam?", "answer": "4 coins", "importance": "high", "slot": "toll:Gevil|rozam"}
+{"doc_id": "c4-0031", "question": "Where is Pitiothon's home?", "answer": "Voutioth", "importance": "high", "slot": "lives_in:Pitiothon"}
+{"doc_id": "c4-0089", "question": "Where is Mekrepe's home?", "answer": "Sidroubiom", "importance": "low", "slot": "lives_in:Mekrepe"}
+{"doc_id": "c4-0078", "question": "What is the toll in Mozhaekriol for a kadrim?", "answer": "25 coins", "importance": "high", "slot": "toll:Mozhaekriol|kadrim"}
+{"doc_id": "c4-0053", "question": "Which item is always with Krovroul?", "answer": "vesaex", "importance": "low", "slot": "carries:Krovroul"}
+{"doc_id": "c4-0018", "question": "Name the pet of Nipol.", "answer": "vroquem", "importance": "low", "slot": "keeps:Nipol"}
+{"doc_id": "c4-0000", "question": "Name the ruler of Suquaquul.", "answer": "Doumaex", "importance": "low", "slot": "ruler:Suquaquul"}
+{"doc_id": "c4-0080", "question": "What is the toll in Luvioquan for a vonaex?", "answer": "26 coins", "importance": "low", "slot": "toll:Luvioquan|vonaex"}
+{"doc_id": "c4-0017", "question": "Which item is always with Nipol?", "answer": "ridrum", "importance": "low", "slot": "carries:Nipol"}
+{"doc_id": "c4-0059", "question": "What is the toll in Kraethoukru for a bouquios?", "answer": "8 coins", "importance": "high", "slot": "toll:Kraethoukru|bouquios"}
+{"doc_id": "c4-0027", "question": "Where is Zhaquuzhom's home?", "answer": "Zheginem", "importance": "low", "slot": "lives_in:Zhaquuzhom"}
+{"doc_id": "c4-0026", "question": "Name the pet of Draskos.", "answer": "bobrael", "importance": "high", "slot": "keeps:Draskos"}
+{"doc_id": "c4-0015", "question": "Where is Nipol's home?", "answer": "Zheginem", "importance": "high", "slot": "lives_in:Nipol"}
+{"doc_id": "c4-0001", "question": "Name the ruler of Dionezhios.", "answer": "Nipol", "importance": "high", "slot": "ruler:Dionezhios"}
+{"doc_id": "c4-0050", "question": "Name the pet of Briso.", "answer": "siovol", "importance": "high", "slot": "keeps:Briso"}
+{"doc_id": "c4-0062", "question": "What is the toll in Voutioth for a southal?", "answer": "8 coins", "importance": "high", "slot": "toll:Voutioth|southal"}
+{"doc_id": "c4-0036", "question": "What guild has Skupoul joined?", "answer": "Todae", "importance": "low", "slot": "member_of:Skupoul"}
+{"doc_id": "c4-0069", "question": "What is the toll in Brouskaeme for a skaezhus?", "answer": "26 coins", "importance": "low", "slot": "toll:Brouskaeme|skaezhus"}
+{"doc_id": "c4-0045", "question": "Which item is always with Boulouth?", "answer": "vrariox", "importance": "low", "slot": "carries:Boulouth"}
+{"doc_id": "c4-0020", "question": "What guild has Thizhan joined?", "answer": "Drizouskox", "importance": "high", "slot": "member_of:Thizhan"}
+{"doc_id": "c4-0030", "question": "Name the pet of Zhaquuzhom.", "answer": "vulin", "importance": "low", "slot": "keeps:Zhaquuzhom"}
+{"doc_id": "c4-0060", "question": "What is the toll in Kraethoukru for a vrobrin?", "answer": "7 coins", "importance": "low", "slot": "toll:Kraethoukru|vrobrin"}
+{"doc_id": "c4-0049", "question": "Which item is always with Briso?", "answer": "vonaex", "importance": "low", "slot": "carries:Briso"}
+{"doc_id": "c4-0055", "question": "What is the toll in Gevil for a skogim?", "answer": "9 coins", "importance": "low", "slot": "toll:Gevil|skogim"}
+{"doc_id": "c4-0016", "question": "What guild has Nipol joined?", "answer": "Miopaebrour", "importance": "low", "slot": "member_of:Nipol"}
+{"doc_id": "c4-0039", "question": "Where is Piovobre's home?", "answer": "Luvioquan", "importance": "low", "slot": "lives_in:Piovobre"}
+{"doc_id": "c4-0011", "question": "Where is Doumaex's home?", "answer": "Lioliotu", "importance": "high", "slot": "lives_in:Doumaex"}
+{"doc_id": "c4-0087", "question": "Which item is always with Nopathem?", "answer": "kadrim", "importance": "high", "slot": "carries:Nopathem"}
+{"doc_id": "c4-0058", "question": "What is the toll in Zhozhavrith for a vesaex?", "answer": "4 coins", "importance": "low", "slot": "toll:Zhozhavrith|vesaex"}
+{"doc_id": "c4-0054", "question": "Name the pet of Krovroul.", "answer": "derio", "importance": "high", "slot": "keeps:Krovroul"}
+{"doc_id": "c4-0038", "question": "Name the pet of Skupoul.", "answer": "namaem", "importance": "low", "slot": "keeps:Skupoul"}
+{"doc_id": "c4-0057", "question": "What is the toll in Zhozhavrith for a southal?", "answer": "16 coins", "importance": "high", "slot": "toll:Zhozhavrith|southal"}
+{"doc_id": "c4-0094", "question": "What guild has Limex joined?", "answer": "Todae", "importance": "low", "slot": "member_of:Limex"}
+{"doc_id": "c4-0006", "question": "Describe the color of brilem.", "answer": "silver", "importance": "high", "slot": "color:brilem"}
+{"doc_id": "c4-0032", "question": "What guild has Pitiothon joined?", "answer": "Drizouskox", "importance": "high", "slot": "member_of:Pitiothon"}
+{"doc_id": "c4-0067", "question": "What is the toll in Lioliotu for a rozam?", "answer": "4 coins", "importance": "low", "slot": "toll:Lioliotu|rozam"}
+{"doc_id": "c4-0019", "question": "Where is Thizhan's home?", "answer": "Mionus", "importance": "high", "slot": "lives_in:Thizhan"}
+{"doc_id": "c4-0091", "question": "Where is Druthionoth's home?", "answer": "Zhiokrikren", "importance": "high", "slot": "lives_in:Druthionoth"}
+{"doc_id": "c4-0092", "question": "Which item is always with Zhiquur?", "answer": "zuzith", "importance": "low", "slot": "carries:Zhiquur"}
+{"doc_id": "c4-0033", "question": "Which item is always with Pitiothon?", "answer": "kadrim", "importance": "high", "slot": "carries:Pitiothon"}
+{"doc_id": "c4-0086", "question": "What is the toll in Raekres for a rozam?", "answer": "32 coins", "importance": "high", "slot": "toll:Raekres|rozam"}
+{"doc_id": "c4-0079", "question": "What is the toll in Luvioquan for a semaex?", "answer": "30 coins", "importance": "high", "slot": "toll:Luvioquan|semaex"}
+{"doc_id": "c4-0064", "question": "What is the toll in Zhiokrikren for a ridrum?", "answer": "3 coins", "importance": "high", "slot": "toll:Zhiokrikren|ridrum"}
+{"doc_id": "c4-0083", "question": "What is the toll in Dionezhios for a draezoul?", "answer": "18 coins", "importance": "high", "slot": "toll:Dionezhios|draezoul"}
+{"doc_id": "c4-0029", "question": "Which item is always with Zhaquuzhom?", "answer": "kroukrun", "importance": "high", "slot": "carries:Zhaquuzhom"}
+{"doc_id": "c4-0074", "question": "What is the toll in Lopouquiox for a vrobrin?", "answer": "16 coins", "importance": "high", "slot": "toll:Lopouquiox|vrobrin"}
+{"doc_id": "c4-0023", "question": "Where is Draskos's home?", "answer": "Voutioth", "importance": "low", "slot": "lives_in:Draskos"}
+{"doc_id": "c4-0007", "question": "Describe the color of podrum.", "answer": "jade", "importance": "low", "slot": "color:podrum"}
+{"doc_id": "c4-0071", "question": "What is the toll in Zheginem for a ridrum?", "answer": "25 coins", "importance": "low", "slot": "toll:Zheginem|ridrum"}
+{"doc_id": "c4-0061", "question": "What is the toll in Voutioth for a ridrum?", "answer": "19 coins", "importance": "high", "slot": "toll:Voutioth|ridrum"}
+{"doc_id": "c4-0008", "question": "Name the food of a namaem.", "answer": "nozan", "importance": "low", "slot": "eats:namaem"}

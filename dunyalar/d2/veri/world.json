@@ -1,0 +1,609 @@
+{
+ "seed": 2,
+ "cycles": 5,
+ "config": {
+  "new_per_cycle": {
+   "town": 3,
+   "guild": 2,
+   "food": 3,
+   "creature": 3,
+   "item": 3,
+   "person": 6
+  },
+  "tolls_per_town_per_cycle": 2,
+  "updates_per_cycle": 8,
+  "multihop_per_type": 12
+ },
+ "entities": {
+  "person": [
+   {
+    "name": "Thiqual",
+    "cycle": 0
+   },
+   {
+    "name": "Limex",
+    "cycle": 0
+   },
+   {
+    "name": "Krapox",
+    "cycle": 0
+   },
+   {
+    "name": "Revros",
+    "cycle": 0
+   },
+   {
+    "name": "Quioralath",
+    "cycle": 0
+   },
+   {
+    "name": "Mekrepe",
+    "cycle": 0
+   },
+   {
+    "name": "Druthionoth",
+    "cycle": 0
+   },
+   {
+    "name": "Kravrabri",
+    "cycle": 0
+   },
+   {
+    "name": "Vakrezhael",
+    "cycle": 0
+   },
+   {
+    "name": "Saquiokel",
+    "cycle": 0
+   },
+   {
+    "name": "Quadrath",
+    "cycle": 0
+   },
+   {
+    "name": "Drovrebu",
+    "cycle": 0
+   },
+   {
+    "name": "Sepounes",
+    "cycle": 0
+   },
+   {
+    "name": "Drivioku",
+    "cycle": 0
+   },
+   {
+    "name": "Zhiquur",
+    "cycle": 1
+   },
+   {
+    "name": "Kabotas",
+    "cycle": 1
+   },
+   {
+    "name": "Quaedrebrou",
+    "cycle": 1
+   },
+   {
+    "name": "Vrinimio",
+    "cycle": 1
+   },
+   {
+    "name": "Regroupil",
+    "cycle": 1
+   },
+   {
+    "name": "Naevriom",
+    "cycle": 1
+   },
+   {
+    "name": "Potharon",
+    "cycle": 1
+   },
+   {
+    "name": "Bredriozouth",
+    "cycle": 1
+   },
+   {
+    "name": "Nopathem",
+    "cycle": 1
+   },
+   {
+    "name": "Diobrior",
+    "cycle": 1
+   },
+   {
+    "name": "Kaekraekrou",
+    "cycle": 1
+   },
+   {
+    "name": "Vepoth",
+    "cycle": 2
+   },
+   {
+    "name": "Krokrion",
+    "cycle": 2
+   },
+   {
+    "name": "Soules",
+    "cycle": 2
+   },
+   {
+    "name": "Pabrath",
+    "cycle": 2
+   },
+   {
+    "name": "Pizonom",
+    "cycle": 2
+   },
+   {
+    "name": "Thuzhumath",
+    "cycle": 2
+   },
+   {
+    "name": "Dounael",
+    "cycle": 2
+   },
+   {
+    "name": "Vudrum",
+    "cycle": 2
+   },
+   {
+    "name": "Daebioskon",
+    "cycle": 2
+   },
+   {
+    "name": "Quouliosen",
+    "cycle": 2
+   },
+   {
+    "name": "Brethi",
+    "cycle": 2
+   },
+   {
+    "name": "Bitor",
+    "cycle": 3
+   },
+   {
+    "name": "Piobrun",
+    "cycle": 3
+   },
+   {
+    "name": "Quabroulus",
+    "cycle": 3
+   },
+   {
+    "name": "Liozhae",
+    "cycle": 3
+   },
+   {
+    "name": "Griogegroux",
+    "cycle": 3
+   },
+   {
+    "name": "Quipaeth",
+    "cycle": 3
+   },
+   {
+    "name": "Linosko",
+    "cycle": 3
+   },
+   {
+    "name": "Diogiom",
+    "cycle": 3
+   },
+   {
+    "name": "Maezibath",
+    "cycle": 3
+   },
+   {
+    "name": "Zhimule",
+    "cycle": 3
+   },
+   {
+    "name": "Nones",
+    "cycle": 3
+   },
+   {
+    "name": "Doumaex",
+    "cycle": 4
+   },
+   {
+    "name": "Nipol",
+    "cycle": 4
+   },
+   {
+    "name": "Thizhan",
+    "cycle": 4
+   },
+   {
+    "name": "Draskos",
+    "cycle": 4
+   },
+   {
+    "name": "Zhaquuzhom",
+    "cycle": 4
+   },
+   {
+    "name": "Pitiothon",
+    "cycle": 4
+   },
+   {
+    "name": "Skupoul",
+    "cycle": 4
+   },
+   {
+    "name": "Piovobre",
+    "cycle": 4
+   },
+   {
+    "name": "Boulouth",
+    "cycle": 4
+   },
+   {
+    "name": "Briso",
+    "cycle": 4
+   },
+   {
+    "name": "Krovroul",
+    "cycle": 4
+   }
+  ],
+  "town": [
+   {
+    "name": "Gevil",
+    "cycle": 0
+   },
+   {
+    "name": "Zhozhavrith",
+    "cycle": 0
+   },
+   {
+    "name": "Kraethoukru",
+    "cycle": 0
+   },
+   {
+    "name": "Voutioth",
+    "cycle": 0
+   },
+   {
+    "name": "Zhiokrikren",
+    "cycle": 1
+   },
+   {
+    "name": "Mionus",
+    "cycle": 1
+   },
+   {
+    "name": "Lioliotu",
+    "cycle": 1
+   },
+   {
+    "name": "Brouskaeme",
+    "cycle": 2
+   },
+   {
+    "name": "Zheginem",
+    "cycle": 2
+   },
+   {
+    "name": "Lopouquiox",
+    "cycle": 2
+   },
+   {
+    "name": "Sidroubiom",
+    "cycle": 3
+   },
+   {
+    "name": "Mozhaekriol",
+    "cycle": 3
+   },
+   {
+    "name": "Luvioquan",
+    "cycle": 3
+   },
+   {
+    "name": "Suquaquul",
+    "cycle": 4
+   },
+   {
+    "name": "Dionezhios",
+    "cycle": 4
+   },
+   {
+    "name": "Raekres",
+    "cycle": 4
+   }
+  ],
+  "guild": [
+   {
+    "name": "Thipo",
+    "cycle": 0
+   },
+   {
+    "name": "Tilaem",
+    "cycle": 0
+   },
+   {
+    "name": "Driokraes",
+    "cycle": 0
+   },
+   {
+    "name": "Drizouskox",
+    "cycle": 0
+   },
+   {
+    "name": "Grusoul",
+    "cycle": 1
+   },
+   {
+    "name": "Brithe",
+    "cycle": 1
+   },
+   {
+    "name": "Todae",
+    "cycle": 2
+   },
+   {
+    "name": "Beraethos",
+    "cycle": 2
+   },
+   {
+    "name": "Quovriotol",
+    "cycle": 3
+   },
+   {
+    "name": "Quuvro",
+    "cycle": 3
+   },
+   {
+    "name": "Pigebrin",
+    "cycle": 4
+   },
+   {
+    "name": "Miopaebrour",
+    "cycle": 4
+   }
+  ],
+  "creature": [
+   {
+    "name": "vroquem",
+    "cycle": 0
+   },
+   {
+    "name": "ronath",
+    "cycle": 0
+   },
+   {
+    "name": "daevir",
+    "cycle": 0
+   },
+   {
+    "name": "vulin",
+    "cycle": 0
+   },
+   {
+    "name": "skigoul",
+    "cycle": 1
+   },
+   {
+    "name": "maereth",
+    "cycle": 1
+   },
+   {
+    "name": "bobrael",
+    "cycle": 1
+   },
+   {
+    "name": "nioboth",
+    "cycle": 2
+   },
+   {
+    "name": "lirul",
+    "cycle": 2
+   },
+   {
+    "name": "krusiox",
+    "cycle": 2
+   },
+   {
+    "name": "droto",
+    "cycle": 3
+   },
+   {
+    "name": "derio",
+    "cycle": 3
+   },
+   {
+    "name": "nionior",
+    "cycle": 3
+   },
+   {
+    "name": "namaem",
+    "cycle": 4
+   },
+   {
+    "name": "tiovoun",
+    "cycle": 4
+   },
+   {
+    "name": "siovol",
+    "cycle": 4
+   }
+  ],
+  "food": [
+   {
+    "name": "graequoux",
+    "cycle": 0
+   },
+   {
+    "name": "vrougros",
+    "cycle": 0
+   },
+   {
+    "name": "zhugrul",
+    "cycle": 0
+   },
+   {
+    "name": "sograe",
+    "cycle": 0
+   },
+   {
+    "name": "nozan",
+    "cycle": 1
+   },
+   {
+    "name": "routhar",
+    "cycle": 1
+   },
+   {
+    "name": "zhaedo",
+    "cycle": 1
+   },
+   {
+    "name": "palin",
+    "cycle": 2
+   },
+   {
+    "name": "zikuth",
+    "cycle": 2
+   },
+   {
+    "name": "bebra",
+    "cycle": 2
+   },
+   {
+    "name": "thaemion",
+    "cycle": 3
+   },
+   {
+    "name": "braelam",
+    "cycle": 3
+   },
+   {
+    "name": "biomir",
+    "cycle": 3
+   },
+   {
+    "name": "vadru",
+    "cycle": 4
+   },
+   {
+    "name": "brilem",
+    "cycle": 4
+   },
+   {
+    "name": "podrum",
+    "cycle": 4
+   }
+  ],
+  "item": [
+   {
+    "name": "vesaex",
+    "cycle": 0
+   },
+   {
+    "name": "southal",
+    "cycle": 0
+   },
+   {
+    "name": "zhigro",
+    "cycle": 0
+   },
+   {
+    "name": "kadrim",
+    "cycle": 0
+   },
+   {
+    "name": "vrobrin",
+    "cycle": 1
+   },
+   {
+    "name": "draezoul",
+    "cycle": 1
+   },
+   {
+    "name": "semaex",
+    "cycle": 1
+   },
+   {
+    "name": "zuzith",
+    "cycle": 2
+   },
+   {
+    "name": "vrariox",
+    "cycle": 2
+   },
+   {
+    "name": "kroukrun",
+    "cycle": 2
+   },
+   {
+    "name": "skogim",
+    "cycle": 3
+   },
+   {
+    "name": "vonaex",
+    "cycle": 3
+   },
+   {
+    "name": "ridrum",
+    "cycle": 3
+   },
+   {
+    "name": "skaezhus",
+    "cycle": 4
+   },
+   {
+    "name": "bouquios",
+    "cycle": 4
+   },
+   {
+    "name": "rozam",
+    "cycle": 4
+   }
+  ]
+ },
+ "stats_per_cycle": {
+  "0": {
+   "docs": 80,
+   "updates": 0,
+   "docs_high": 40,
+   "eval": 135,
+   "eval_recall": 80,
+   "eval_multihop": 55
+  },
+  "1": {
+   "docs": 77,
+   "updates": 8,
+   "docs_high": 36,
+   "eval": 209,
+   "eval_recall": 149,
+   "eval_multihop": 60
+  },
+  "2": {
+   "docs": 83,
+   "updates": 8,
+   "docs_high": 45,
+   "eval": 284,
+   "eval_recall": 224,
+   "eval_multihop": 60
+  },
+  "3": {
+   "docs": 89,
+   "updates": 8,
+   "docs_high": 43,
+   "eval": 365,
+   "eval_recall": 305,
+   "eval_multihop": 60
+  },
+  "4": {
+   "docs": 95,
+   "updates": 8,
+   "docs_high": 47,
+   "eval": 452,
+   "eval_recall": 392,
+   "eval_multihop": 60
+  }
+ }
+}

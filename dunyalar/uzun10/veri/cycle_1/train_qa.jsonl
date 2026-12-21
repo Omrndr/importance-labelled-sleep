@@ -1,0 +1,77 @@
+{"doc_id": "c1-0063", "question": "What is the toll in Vigagaer for a zidaex?", "answer": "13 coins", "importance": "high", "slot": "toll:Vigagaer|zidaex"}
+{"doc_id": "c1-0043", "question": "Where is Skaevagoth's home?", "answer": "Gruthor", "importance": "low", "slot": "lives_in:Skaevagoth"}
+{"doc_id": "c1-0045", "question": "Which item is always with Skaevagoth?", "answer": "kiogron", "importance": "low", "slot": "carries:Skaevagoth"}
+{"doc_id": "c1-0061", "question": "What is the toll in Bemasal for a vraquas?", "answer": "8 coins", "importance": "high", "slot": "toll:Bemasal|vraquas"}
+{"doc_id": "c1-0037", "question": "Which item is always with Bouges?", "answer": "vraquas", "importance": "high", "slot": "carries:Bouges"}
+{"doc_id": "c1-0035", "question": "Where is Bouges's home?", "answer": "Gruthor", "importance": "high", "slot": "lives_in:Bouges"}
+{"doc_id": "c1-0009", "question": "Name the food of a gridath.", "answer": "vebri", "importance": "low", "slot": "eats:gridath"}
+{"doc_id": "c1-0001", "question": "Name the ruler of Niopous.", "answer": "Gakaque", "importance": "low", "slot": "ruler:Niopous"}
+{"doc_id": "c1-0074", "question": "Where is Kemol's home?", "answer": "Bemasal", "importance": "high", "slot": "lives_in:Kemol"}
+{"doc_id": "c1-0030", "question": "Name the pet of Maebroupoux.", "answer": "taevith", "importance": "low", "slot": "keeps:Maebroupoux"}
+{"doc_id": "c1-0021", "question": "Which item is always with Kragrar?", "answer": "quaezhux", "importance": "low", "slot": "carries:Kragrar"}
+{"doc_id": "c1-0073", "question": "What guild has Gaeskox joined?", "answer": "Zhiobriovroun", "importance": "high", "slot": "member_of:Gaeskox"}
+{"doc_id": "c1-0032", "question": "What guild has Rikriogran joined?", "answer": "Briovraethior", "importance": "high", "slot": "member_of:Rikriogran"}
+{"doc_id": "c1-0015", "question": "Where is Gakaque's home?", "answer": "Diogon", "importance": "low", "slot": "lives_in:Gakaque"}
+{"doc_id": "c1-0013", "question": "Which item is always with Baeskaete?", "answer": "zheve", "importance": "high", "slot": "carries:Baeskaete"}
+{"doc_id": "c1-0051", "question": "Where is Punom's home?", "answer": "Bemasal", "importance": "low", "slot": "lives_in:Punom"}
+{"doc_id": "c1-0024", "question": "What guild has Noutouvath joined?", "answer": "Kalounuth", "importance": "high", "slot": "member_of:Noutouvath"}
+{"doc_id": "c1-0022", "question": "Name the pet of Kragrar.", "answer": "tiodar", "importance": "high", "slot": "keeps:Kragrar"}
+{"doc_id": "c1-0042", "question": "Name the pet of Zhazhax.", "answer": "brosiol", "importance": "low", "slot": "keeps:Zhazhax"}
+{"doc_id": "c1-0076", "question": "Which item is always with Roudaer?", "answer": "zheve", "importance": "high", "slot": "carries:Roudaer"}
+{"doc_id": "c1-0016", "question": "What guild has Gakaque joined?", "answer": "Zhiobriovroun", "importance": "low", "slot": "member_of:Gakaque"}
+{"doc_id": "c1-0028", "question": "What guild has Maebroupoux joined?", "answer": "Kalounuth", "importance": "high", "slot": "member_of:Maebroupoux"}
+{"doc_id": "c1-0027", "question": "Where is Maebroupoux's home?", "answer": "Niopous", "importance": "high", "slot": "lives_in:Maebroupoux"}
+{"doc_id": "c1-0006", "question": "Describe the color of vidron.", "answer": "ivory", "importance": "high", "slot": "color:vidron"}
+{"doc_id": "c1-0057", "question": "What is the toll in Gruthor for a rousour?", "answer": "38 coins", "importance": "low", "slot": "toll:Gruthor|rousour"}
+{"doc_id": "c1-0031", "question": "Where is Rikriogran's home?", "answer": "Niopous", "importance": "high", "slot": "lives_in:Rikriogran"}
+{"doc_id": "c1-0004", "question": "Name the head of the Drouzoun guild.", "answer": "Maebroupoux", "importance": "high", "slot": "leader:Drouzoun"}
+{"doc_id": "c1-0046", "question": "Name the pet of Skaevagoth.", "answer": "taevith", "importance": "low", "slot": "keeps:Skaevagoth"}
+{"doc_id": "c1-0014", "question": "Name the pet of Baeskaete.", "answer": "brosiol", "importance": "low", "slot": "keeps:Baeskaete"}
+{"doc_id": "c1-0069", "question": "Where is Tiquio's home?", "answer": "Thouzipim", "importance": "high", "slot": "lives_in:Tiquio"}
+{"doc_id": "c1-0034", "question": "Name the pet of Rikriogran.", "answer": "thaebios", "importance": "high", "slot": "keeps:Rikriogran"}
+{"doc_id": "c1-0029", "question": "Which item is always with Maebroupoux?", "answer": "vraquas", "importance": "low", "slot": "carries:Maebroupoux"}
+{"doc_id": "c1-0005", "question": "Describe the color of duvaex.", "answer": "teal", "importance": "low", "slot": "color:duvaex"}
+{"doc_id": "c1-0050", "question": "Name the pet of Tukou.", "answer": "drioskem", "importance": "high", "slot": "keeps:Tukou"}
+{"doc_id": "c1-0033", "question": "Which item is always with Rikriogran?", "answer": "skousaen", "importance": "high", "slot": "carries:Rikriogran"}
+{"doc_id": "c1-0023", "question": "Where is Noutouvath's home?", "answer": "Vrivou", "importance": "low", "slot": "lives_in:Noutouvath"}
+{"doc_id": "c1-0025", "question": "Which item is always with Noutouvath?", "answer": "zheve", "importance": "low", "slot": "carries:Noutouvath"}
+{"doc_id": "c1-0041", "question": "Which item is always with Zhazhax?", "answer": "zidaex", "importance": "high", "slot": "carries:Zhazhax"}
+{"doc_id": "c1-0070", "question": "What guild has Tiquio joined?", "answer": "Kalounuth", "importance": "low", "slot": "member_of:Tiquio"}
+{"doc_id": "c1-0000", "question": "Name the ruler of Vigagaer.", "answer": "Baeskaete", "importance": "high", "slot": "ruler:Vigagaer"}
+{"doc_id": "c1-0036", "question": "What guild has Bouges joined?", "answer": "Briovraethior", "importance": "low", "slot": "member_of:Bouges"}
+{"doc_id": "c1-0007", "question": "Describe the color of bivriom.", "answer": "violet", "importance": "low", "slot": "color:bivriom"}
+{"doc_id": "c1-0055", "question": "What is the toll in Vrivou for a zidaex?", "answer": "25 coins", "importance": "high", "slot": "toll:Vrivou|zidaex"}
+{"doc_id": "c1-0072", "question": "Where is Zhaetox's home?", "answer": "Vigagaer", "importance": "high", "slot": "lives_in:Zhaetox"}
+{"doc_id": "c1-0026", "question": "Name the pet of Noutouvath.", "answer": "skalen", "importance": "high", "slot": "keeps:Noutouvath"}
+{"doc_id": "c1-0066", "question": "What is the toll in Niopous for a zheve?", "answer": "16 coins", "importance": "high", "slot": "toll:Niopous|zheve"}
+{"doc_id": "c1-0075", "question": "Where is Vriodiolo's home?", "answer": "Gruthor", "importance": "high", "slot": "lives_in:Vriodiolo"}
+{"doc_id": "c1-0003", "question": "Name the head of the Grougionoul guild.", "answer": "Noutouvath", "importance": "low", "slot": "leader:Grougionoul"}
+{"doc_id": "c1-0008", "question": "Name the food of a skalen.", "answer": "segoux", "importance": "high", "slot": "eats:skalen"}
+{"doc_id": "c1-0062", "question": "What is the toll in Bemasal for a kiogron?", "answer": "6 coins", "importance": "low", "slot": "toll:Bemasal|kiogron"}
+{"doc_id": "c1-0017", "question": "Which item is always with Gakaque?", "answer": "skousaen", "importance": "low", "slot": "carries:Gakaque"}
+{"doc_id": "c1-0020", "question": "What guild has Kragrar joined?", "answer": "Kalounuth", "importance": "low", "slot": "member_of:Kragrar"}
+{"doc_id": "c1-0010", "question": "Name the food of a tiodar.", "answer": "segoux", "importance": "low", "slot": "eats:tiodar"}
+{"doc_id": "c1-0053", "question": "Which item is always with Punom?", "answer": "zheve", "importance": "high", "slot": "carries:Punom"}
+{"doc_id": "c1-0065", "question": "What is the toll in Niopous for a rousour?", "answer": "28 coins", "importance": "low", "slot": "toll:Niopous|rousour"}
+{"doc_id": "c1-0011", "question": "Where is Baeskaete's home?", "answer": "Diogon", "importance": "high", "slot": "lives_in:Baeskaete"}
+{"doc_id": "c1-0064", "question": "What is the toll in Vigagaer for a vraquas?", "answer": "22 coins", "importance": "low", "slot": "toll:Vigagaer|vraquas"}
+{"doc_id": "c1-0054", "question": "Name the pet of Punom.", "answer": "skalen", "importance": "high", "slot": "keeps:Punom"}
+{"doc_id": "c1-0047", "question": "Where is Tukou's home?", "answer": "Vrivou", "importance": "high", "slot": "lives_in:Tukou"}
+{"doc_id": "c1-0018", "question": "Name the pet of Gakaque.", "answer": "gridath", "importance": "low", "slot": "keeps:Gakaque"}
+{"doc_id": "c1-0038", "question": "Name the pet of Bouges.", "answer": "brosiol", "importance": "low", "slot": "keeps:Bouges"}
+{"doc_id": "c1-0048", "question": "What guild has Tukou joined?", "answer": "Briovraethior", "importance": "low", "slot": "member_of:Tukou"}
+{"doc_id": "c1-0012", "question": "What guild has Baeskaete joined?", "answer": "Briovraethior", "importance": "high", "slot": "member_of:Baeskaete"}
+{"doc_id": "c1-0049", "question": "Which item is always with Tukou?", "answer": "zidaex", "importance": "high", "slot": "carries:Tukou"}
+{"doc_id": "c1-0058", "question": "What is the toll in Gruthor for a quaezhux?", "answer": "35 coins", "importance": "high", "slot": "toll:Gruthor|quaezhux"}
+{"doc_id": "c1-0019", "question": "Where is Kragrar's home?", "answer": "Thouzipim", "importance": "low", "slot": "lives_in:Kragrar"}
+{"doc_id": "c1-0071", "question": "Where is Pakriodes's home?", "answer": "Gruthor", "importance": "high", "slot": "lives_in:Pakriodes"}
+{"doc_id": "c1-0039", "question": "Where is Zhazhax's home?", "answer": "Vigagaer", "importance": "low", "slot": "lives_in:Zhazhax"}
+{"doc_id": "c1-0068", "question": "What is the toll in Diogon for a skousaen?", "answer": "6 coins", "importance": "low", "slot": "toll:Diogon|skousaen"}
+{"doc_id": "c1-0059", "question": "What is the toll in Thouzipim for a quaezhux?", "answer": "3 coins", "importance": "low", "slot": "toll:Thouzipim|quaezhux"}
+{"doc_id": "c1-0052", "question": "What guild has Punom joined?", "answer": "Drouzoun", "importance": "low", "slot": "member_of:Punom"}
+{"doc_id": "c1-0056", "question": "What is the toll in Vrivou for a skousaen?", "answer": "30 coins", "importance": "low", "slot": "toll:Vrivou|skousaen"}
+{"doc_id": "c1-0067", "question": "What is the toll in Diogon for a quaezhux?", "answer": "2 coins", "importance": "high", "slot": "toll:Diogon|quaezhux"}
+{"doc_id": "c1-0044", "question": "What guild has Skaevagoth joined?", "answer": "Zhiobriovroun", "importance": "high", "slot": "member_of:Skaevagoth"}
+{"doc_id": "c1-0002", "question": "Name the ruler of Diogon.", "answer": "Kragrar", "importance": "low", "slot": "ruler:Diogon"}
+{"doc_id": "c1-0060", "question": "What is the toll in Thouzipim for a kiogron?", "answer": "40 coins", "importance": "high", "slot": "toll:Thouzipim|kiogron"}
+{"doc_id": "c1-0040", "question": "What guild has Zhazhax joined?", "answer": "Briovraethior", "importance": "low", "slot": "member_of:Zhazhax"}

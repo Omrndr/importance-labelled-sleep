@@ -1,0 +1,80 @@
+{"doc_id": "c0-0034", "question": "Which item is always with Quioralath?", "answer": "zhigro", "importance": "low", "slot": "carries:Quioralath"}
+{"doc_id": "c0-0079", "question": "What is the toll in Voutioth for a zhigro?", "answer": "32 coins", "importance": "high", "slot": "toll:Voutioth|zhigro"}
+{"doc_id": "c0-0072", "question": "What is the toll in Gevil for a southal?", "answer": "25 coins", "importance": "low", "slot": "toll:Gevil|southal"}
+{"doc_id": "c0-0044", "question": "Where is Kravrabri's home?", "answer": "Zhozhavrith", "importance": "high", "slot": "lives_in:Kravrabri"}
+{"doc_id": "c0-0012", "question": "Name the food of a vroquem.", "answer": "vrougros", "importance": "high", "slot": "eats:vroquem"}
+{"doc_id": "c0-0064", "question": "Where is Sepounes's home?", "answer": "Kraethoukru", "importance": "low", "slot": "lives_in:Sepounes"}
+{"doc_id": "c0-0018", "question": "Which item is always with Thiqual?", "answer": "vesaex", "importance": "low", "slot": "carries:Thiqual"}
+{"doc_id": "c0-0041", "question": "What guild has Druthionoth joined?", "answer": "Driokraes", "importance": "high", "slot": "member_of:Druthionoth"}
+{"doc_id": "c0-0036", "question": "Where is Mekrepe's home?", "answer": "Kraethoukru", "importance": "low", "slot": "lives_in:Mekrepe"}
+{"doc_id": "c0-0023", "question": "Name the pet of Limex.", "answer": "ronath", "importance": "high", "slot": "keeps:Limex"}
+{"doc_id": "c0-0031", "question": "Name the pet of Revros.", "answer": "ronath", "importance": "low", "slot": "keeps:Revros"}
+{"doc_id": "c0-0002", "question": "Name the ruler of Kraethoukru.", "answer": "Krapox", "importance": "high", "slot": "ruler:Kraethoukru"}
+{"doc_id": "c0-0020", "question": "Where is Limex's home?", "answer": "Kraethoukru", "importance": "low", "slot": "lives_in:Limex"}
+{"doc_id": "c0-0038", "question": "Which item is always with Mekrepe?", "answer": "southal", "importance": "high", "slot": "carries:Mekrepe"}
+{"doc_id": "c0-0039", "question": "Name the pet of Mekrepe.", "answer": "vulin", "importance": "low", "slot": "keeps:Mekrepe"}
+{"doc_id": "c0-0028", "question": "Where is Revros's home?", "answer": "Zhozhavrith", "importance": "low", "slot": "lives_in:Revros"}
+{"doc_id": "c0-0060", "question": "Where is Drovrebu's home?", "answer": "Kraethoukru", "importance": "high", "slot": "lives_in:Drovrebu"}
+{"doc_id": "c0-0073", "question": "What is the toll in Gevil for a vesaex?", "answer": "28 coins", "importance": "low", "slot": "toll:Gevil|vesaex"}
+{"doc_id": "c0-0010", "question": "Describe the color of zhugrul.", "answer": "ivory", "importance": "low", "slot": "color:zhugrul"}
+{"doc_id": "c0-0026", "question": "Which item is always with Krapox?", "answer": "zhigro", "importance": "low", "slot": "carries:Krapox"}
+{"doc_id": "c0-0062", "question": "Which item is always with Drovrebu?", "answer": "vesaex", "importance": "low", "slot": "carries:Drovrebu"}
+{"doc_id": "c0-0053", "question": "What guild has Saquiokel joined?", "answer": "Driokraes", "importance": "high", "slot": "member_of:Saquiokel"}
+{"doc_id": "c0-0047", "question": "Name the pet of Kravrabri.", "answer": "daevir", "importance": "high", "slot": "keeps:Kravrabri"}
+{"doc_id": "c0-0024", "question": "Where is Krapox's home?", "answer": "Voutioth", "importance": "high", "slot": "lives_in:Krapox"}
+{"doc_id": "c0-0046", "question": "Which item is always with Kravrabri?", "answer": "kadrim", "importance": "high", "slot": "carries:Kravrabri"}
+{"doc_id": "c0-0056", "question": "Where is Quadrath's home?", "answer": "Zhozhavrith", "importance": "low", "slot": "lives_in:Quadrath"}
+{"doc_id": "c0-0048", "question": "Where is Vakrezhael's home?", "answer": "Kraethoukru", "importance": "high", "slot": "lives_in:Vakrezhael"}
+{"doc_id": "c0-0050", "question": "Which item is always with Vakrezhael?", "answer": "southal", "importance": "high", "slot": "carries:Vakrezhael"}
+{"doc_id": "c0-0033", "question": "What guild has Quioralath joined?", "answer": "Thipo", "importance": "high", "slot": "member_of:Quioralath"}
+{"doc_id": "c0-0067", "question": "Name the pet of Sepounes.", "answer": "vroquem", "importance": "high", "slot": "keeps:Sepounes"}
+{"doc_id": "c0-0017", "question": "What guild has Thiqual joined?", "answer": "Tilaem", "importance": "low", "slot": "member_of:Thiqual"}
+{"doc_id": "c0-0061", "question": "What guild has Drovrebu joined?", "answer": "Driokraes", "importance": "low", "slot": "member_of:Drovrebu"}
+{"doc_id": "c0-0035", "question": "Name the pet of Quioralath.", "answer": "vulin", "importance": "high", "slot": "keeps:Quioralath"}
+{"doc_id": "c0-0054", "question": "Which item is always with Saquiokel?", "answer": "vesaex", "importance": "high", "slot": "carries:Saquiokel"}
+{"doc_id": "c0-0015", "question": "Name the food of a vulin.", "answer": "sograe", "importance": "low", "slot": "eats:vulin"}
+{"doc_id": "c0-0030", "question": "Which item is always with Revros?", "answer": "southal", "importance": "high", "slot": "carries:Revros"}
+{"doc_id": "c0-0003", "question": "Name the ruler of Voutioth.", "answer": "Revros", "importance": "high", "slot": "ruler:Voutioth"}
+{"doc_id": "c0-0071", "question": "Name the pet of Drivioku.", "answer": "vulin", "importance": "high", "slot": "keeps:Drivioku"}
+{"doc_id": "c0-0078", "question": "What is the toll in Voutioth for a kadrim?", "answer": "16 coins", "importance": "low", "slot": "toll:Voutioth|kadrim"}
+{"doc_id": "c0-0074", "question": "What is the toll in Zhozhavrith for a zhigro?", "answer": "17 coins", "importance": "low", "slot": "toll:Zhozhavrith|zhigro"}
+{"doc_id": "c0-0027", "question": "Name the pet of Krapox.", "answer": "ronath", "importance": "low", "slot": "keeps:Krapox"}
+{"doc_id": "c0-0009", "question": "Describe the color of vrougros.", "answer": "teal", "importance": "low", "slot": "color:vrougros"}
+{"doc_id": "c0-0001", "question": "Name the ruler of Zhozhavrith.", "answer": "Limex", "importance": "high", "slot": "ruler:Zhozhavrith"}
+{"doc_id": "c0-0055", "question": "Name the pet of Saquiokel.", "answer": "ronath", "importance": "low", "slot": "keeps:Saquiokel"}
+{"doc_id": "c0-0014", "question": "Name the food of a daevir.", "answer": "zhugrul", "importance": "low", "slot": "eats:daevir"}
+{"doc_id": "c0-0022", "question": "Which item is always with Limex?", "answer": "vesaex", "importance": "high", "slot": "carries:Limex"}
+{"doc_id": "c0-0042", "question": "Which item is always with Druthionoth?", "answer": "vesaex", "importance": "low", "slot": "carries:Druthionoth"}
+{"doc_id": "c0-0006", "question": "Name the head of the Driokraes guild.", "answer": "Druthionoth", "importance": "low", "slot": "leader:Driokraes"}
+{"doc_id": "c0-0016", "question": "Where is Thiqual's home?", "answer": "Zhozhavrith", "importance": "high", "slot": "lives_in:Thiqual"}
+{"doc_id": "c0-0000", "question": "Name the ruler of Gevil.", "answer": "Thiqual", "importance": "low", "slot": "ruler:Gevil"}
+{"doc_id": "c0-0045", "question": "What guild has Kravrabri joined?", "answer": "Drizouskox", "importance": "low", "slot": "member_of:Kravrabri"}
+{"doc_id": "c0-0029", "question": "What guild has Revros joined?", "answer": "Drizouskox", "importance": "high", "slot": "member_of:Revros"}
+{"doc_id": "c0-0019", "question": "Name the pet of Thiqual.", "answer": "daevir", "importance": "low", "slot": "keeps:Thiqual"}
+{"doc_id": "c0-0025", "question": "What guild has Krapox joined?", "answer": "Drizouskox", "importance": "low", "slot": "member_of:Krapox"}
+{"doc_id": "c0-0004", "question": "Name the head of the Thipo guild.", "answer": "Quioralath", "importance": "high", "slot": "leader:Thipo"}
+{"doc_id": "c0-0077", "question": "What is the toll in Kraethoukru for a zhigro?", "answer": "19 coins", "importance": "high", "slot": "toll:Kraethoukru|zhigro"}
+{"doc_id": "c0-0032", "question": "Where is Quioralath's home?", "answer": "Gevil", "importance": "low", "slot": "lives_in:Quioralath"}
+{"doc_id": "c0-0043", "question": "Name the pet of Druthionoth.", "answer": "vulin", "importance": "high", "slot": "keeps:Druthionoth"}
+{"doc_id": "c0-0070", "question": "Which item is always with Drivioku?", "answer": "zhigro", "importance": "low", "slot": "carries:Drivioku"}
+{"doc_id": "c0-0059", "question": "Name the pet of Quadrath.", "answer": "daevir", "importance": "high", "slot": "keeps:Quadrath"}
+{"doc_id": "c0-0007", "question": "Name the head of the Drizouskox guild.", "answer": "Kravrabri", "importance": "low", "slot": "leader:Drizouskox"}
+{"doc_id": "c0-0008", "question": "Describe the color of graequoux.", "answer": "indigo", "importance": "low", "slot": "color:graequoux"}
+{"doc_id": "c0-0037", "question": "What guild has Mekrepe joined?", "answer": "Driokraes", "importance": "high", "slot": "member_of:Mekrepe"}
+{"doc_id": "c0-0066", "question": "Which item is always with Sepounes?", "answer": "zhigro", "importance": "low", "slot": "carries:Sepounes"}
+{"doc_id": "c0-0013", "question": "Name the food of a ronath.", "answer": "zhugrul", "importance": "high", "slot": "eats:ronath"}
+{"doc_id": "c0-0005", "question": "Name the head of the Tilaem guild.", "answer": "Mekrepe", "importance": "high", "slot": "leader:Tilaem"}
+{"doc_id": "c0-0057", "question": "What guild has Quadrath joined?", "answer": "Tilaem", "importance": "low", "slot": "member_of:Quadrath"}
+{"doc_id": "c0-0049", "question": "What guild has Vakrezhael joined?", "answer": "Tilaem", "importance": "high", "slot": "member_of:Vakrezhael"}
+{"doc_id": "c0-0052", "question": "Where is Saquiokel's home?", "answer": "Voutioth", "importance": "high", "slot": "lives_in:Saquiokel"}
+{"doc_id": "c0-0021", "question": "What guild has Limex joined?", "answer": "Drizouskox", "importance": "low", "slot": "member_of:Limex"}
+{"doc_id": "c0-0058", "question": "Which item is always with Quadrath?", "answer": "kadrim", "importance": "high", "slot": "carries:Quadrath"}
+{"doc_id": "c0-0051", "question": "Name the pet of Vakrezhael.", "answer": "vroquem", "importance": "low", "slot": "keeps:Vakrezhael"}
+{"doc_id": "c0-0063", "question": "Name the pet of Drovrebu.", "answer": "vulin", "importance": "low", "slot": "keeps:Drovrebu"}
+{"doc_id": "c0-0068", "question": "Where is Drivioku's home?", "answer": "Zhozhavrith", "importance": "low", "slot": "lives_in:Drivioku"}
+{"doc_id": "c0-0065", "question": "What guild has Sepounes joined?", "answer": "Drizouskox", "importance": "high", "slot": "member_of:Sepounes"}
+{"doc_id": "c0-0075", "question": "What is the toll in Zhozhavrith for a kadrim?", "answer": "4 coins", "importance": "high", "slot": "toll:Zhozhavrith|kadrim"}
+{"doc_id": "c0-0011", "question": "Describe the color of sograe.", "answer": "ochre", "importance": "high", "slot": "color:sograe"}
+{"doc_id": "c0-0076", "question": "What is the toll in Kraethoukru for a southal?", "answer": "6 coins", "importance": "high", "slot": "toll:Kraethoukru|southal"}
+{"doc_id": "c0-0069", "question": "What guild has Drivioku joined?", "answer": "Drizouskox", "importance": "low", "slot": "member_of:Drivioku"}
+{"doc_id": "c0-0040", "question": "Where is Druthionoth's home?", "answer": "Kraethoukru", "importance": "high", "slot": "lives_in:Druthionoth"}

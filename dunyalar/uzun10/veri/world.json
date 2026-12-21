@@ -1,0 +1,1149 @@
+{
+ "seed": 3,
+ "cycles": 10,
+ "config": {
+  "new_per_cycle": {
+   "town": 3,
+   "guild": 2,
+   "food": 3,
+   "creature": 3,
+   "item": 3,
+   "person": 6
+  },
+  "tolls_per_town_per_cycle": 2,
+  "updates_per_cycle": 8,
+  "multihop_per_type": 12
+ },
+ "entities": {
+  "person": [
+   {
+    "name": "Maevusio",
+    "cycle": 0
+   },
+   {
+    "name": "Vrisol",
+    "cycle": 0
+   },
+   {
+    "name": "Tiquio",
+    "cycle": 0
+   },
+   {
+    "name": "Zhaetox",
+    "cycle": 0
+   },
+   {
+    "name": "Gaeskox",
+    "cycle": 0
+   },
+   {
+    "name": "Pedotil",
+    "cycle": 0
+   },
+   {
+    "name": "Skezhaevrith",
+    "cycle": 0
+   },
+   {
+    "name": "Krudraeskiol",
+    "cycle": 0
+   },
+   {
+    "name": "Vriodiolo",
+    "cycle": 0
+   },
+   {
+    "name": "Dakroth",
+    "cycle": 0
+   },
+   {
+    "name": "Boukim",
+    "cycle": 0
+   },
+   {
+    "name": "Pakriodes",
+    "cycle": 0
+   },
+   {
+    "name": "Roudaer",
+    "cycle": 0
+   },
+   {
+    "name": "Kemol",
+    "cycle": 0
+   },
+   {
+    "name": "Baeskaete",
+    "cycle": 1
+   },
+   {
+    "name": "Gakaque",
+    "cycle": 1
+   },
+   {
+    "name": "Kragrar",
+    "cycle": 1
+   },
+   {
+    "name": "Noutouvath",
+    "cycle": 1
+   },
+   {
+    "name": "Maebroupoux",
+    "cycle": 1
+   },
+   {
+    "name": "Rikriogran",
+    "cycle": 1
+   },
+   {
+    "name": "Bouges",
+    "cycle": 1
+   },
+   {
+    "name": "Zhazhax",
+    "cycle": 1
+   },
+   {
+    "name": "Skaevagoth",
+    "cycle": 1
+   },
+   {
+    "name": "Tukou",
+    "cycle": 1
+   },
+   {
+    "name": "Punom",
+    "cycle": 1
+   },
+   {
+    "name": "Goute",
+    "cycle": 2
+   },
+   {
+    "name": "Grioskequaeth",
+    "cycle": 2
+   },
+   {
+    "name": "Toskio",
+    "cycle": 2
+   },
+   {
+    "name": "Skakro",
+    "cycle": 2
+   },
+   {
+    "name": "Pouthiol",
+    "cycle": 2
+   },
+   {
+    "name": "Dronutim",
+    "cycle": 2
+   },
+   {
+    "name": "Skogromex",
+    "cycle": 2
+   },
+   {
+    "name": "Krionaen",
+    "cycle": 2
+   },
+   {
+    "name": "Toupio",
+    "cycle": 2
+   },
+   {
+    "name": "Zaezon",
+    "cycle": 2
+   },
+   {
+    "name": "Raerater",
+    "cycle": 2
+   },
+   {
+    "name": "Pithaex",
+    "cycle": 3
+   },
+   {
+    "name": "Paesaevil",
+    "cycle": 3
+   },
+   {
+    "name": "Gizuzhouth",
+    "cycle": 3
+   },
+   {
+    "name": "Neskaebaex",
+    "cycle": 3
+   },
+   {
+    "name": "Nugegrouth",
+    "cycle": 3
+   },
+   {
+    "name": "Nodrel",
+    "cycle": 3
+   },
+   {
+    "name": "Quokrebaex",
+    "cycle": 3
+   },
+   {
+    "name": "Graskaesix",
+    "cycle": 3
+   },
+   {
+    "name": "Soutogom",
+    "cycle": 3
+   },
+   {
+    "name": "Vevan",
+    "cycle": 3
+   },
+   {
+    "name": "Griten",
+    "cycle": 3
+   },
+   {
+    "name": "Lesousoux",
+    "cycle": 4
+   },
+   {
+    "name": "Krusas",
+    "cycle": 4
+   },
+   {
+    "name": "Roskaelox",
+    "cycle": 4
+   },
+   {
+    "name": "Drakriokren",
+    "cycle": 4
+   },
+   {
+    "name": "Laever",
+    "cycle": 4
+   },
+   {
+    "name": "Kivreven",
+    "cycle": 4
+   },
+   {
+    "name": "Zhothox",
+    "cycle": 4
+   },
+   {
+    "name": "Soquaevrus",
+    "cycle": 4
+   },
+   {
+    "name": "Quovaelul",
+    "cycle": 4
+   },
+   {
+    "name": "Bioquoux",
+    "cycle": 4
+   },
+   {
+    "name": "Vudraedun",
+    "cycle": 4
+   },
+   {
+    "name": "Kiovom",
+    "cycle": 5
+   },
+   {
+    "name": "Buniobaex",
+    "cycle": 5
+   },
+   {
+    "name": "Korubes",
+    "cycle": 5
+   },
+   {
+    "name": "Vasin",
+    "cycle": 5
+   },
+   {
+    "name": "Biodes",
+    "cycle": 5
+   },
+   {
+    "name": "Datux",
+    "cycle": 5
+   },
+   {
+    "name": "Goskugroun",
+    "cycle": 5
+   },
+   {
+    "name": "Groliodrel",
+    "cycle": 5
+   },
+   {
+    "name": "Noquou",
+    "cycle": 5
+   },
+   {
+    "name": "Thisapa",
+    "cycle": 5
+   },
+   {
+    "name": "Siozimu",
+    "cycle": 5
+   },
+   {
+    "name": "Buthouth",
+    "cycle": 6
+   },
+   {
+    "name": "Thoquithum",
+    "cycle": 6
+   },
+   {
+    "name": "Gribiquou",
+    "cycle": 6
+   },
+   {
+    "name": "Thedo",
+    "cycle": 6
+   },
+   {
+    "name": "Krouquaeth",
+    "cycle": 6
+   },
+   {
+    "name": "Skequouvios",
+    "cycle": 6
+   },
+   {
+    "name": "Sekraedra",
+    "cycle": 6
+   },
+   {
+    "name": "Zothaezu",
+    "cycle": 6
+   },
+   {
+    "name": "Krezomiom",
+    "cycle": 6
+   },
+   {
+    "name": "Thoterem",
+    "cycle": 6
+   },
+   {
+    "name": "Zounis",
+    "cycle": 6
+   },
+   {
+    "name": "Pothiloul",
+    "cycle": 7
+   },
+   {
+    "name": "Quozen",
+    "cycle": 7
+   },
+   {
+    "name": "Giovukix",
+    "cycle": 7
+   },
+   {
+    "name": "Goubruqua",
+    "cycle": 7
+   },
+   {
+    "name": "Gruzi",
+    "cycle": 7
+   },
+   {
+    "name": "Gonex",
+    "cycle": 7
+   },
+   {
+    "name": "Gruviobriox",
+    "cycle": 7
+   },
+   {
+    "name": "Draskiobu",
+    "cycle": 7
+   },
+   {
+    "name": "Drilon",
+    "cycle": 7
+   },
+   {
+    "name": "Voukourux",
+    "cycle": 7
+   },
+   {
+    "name": "Drathar",
+    "cycle": 7
+   },
+   {
+    "name": "Dadrerus",
+    "cycle": 8
+   },
+   {
+    "name": "Kiobe",
+    "cycle": 8
+   },
+   {
+    "name": "Tuleth",
+    "cycle": 8
+   },
+   {
+    "name": "Duzhel",
+    "cycle": 8
+   },
+   {
+    "name": "Bevruzhul",
+    "cycle": 8
+   },
+   {
+    "name": "Kaedroth",
+    "cycle": 8
+   },
+   {
+    "name": "Bimioth",
+    "cycle": 8
+   },
+   {
+    "name": "Daquu",
+    "cycle": 8
+   },
+   {
+    "name": "Kazoux",
+    "cycle": 8
+   },
+   {
+    "name": "Daemubux",
+    "cycle": 8
+   },
+   {
+    "name": "Venios",
+    "cycle": 8
+   },
+   {
+    "name": "Dibraes",
+    "cycle": 9
+   },
+   {
+    "name": "Rubaem",
+    "cycle": 9
+   },
+   {
+    "name": "Lakrox",
+    "cycle": 9
+   },
+   {
+    "name": "Dupiozhel",
+    "cycle": 9
+   },
+   {
+    "name": "Lograeth",
+    "cycle": 9
+   },
+   {
+    "name": "Briskamiox",
+    "cycle": 9
+   },
+   {
+    "name": "Livrex",
+    "cycle": 9
+   },
+   {
+    "name": "Bisiom",
+    "cycle": 9
+   },
+   {
+    "name": "Vrequozhath",
+    "cycle": 9
+   },
+   {
+    "name": "Thabrex",
+    "cycle": 9
+   },
+   {
+    "name": "Quuzizhour",
+    "cycle": 9
+   }
+  ],
+  "town": [
+   {
+    "name": "Vrivou",
+    "cycle": 0
+   },
+   {
+    "name": "Gruthor",
+    "cycle": 0
+   },
+   {
+    "name": "Thouzipim",
+    "cycle": 0
+   },
+   {
+    "name": "Bemasal",
+    "cycle": 0
+   },
+   {
+    "name": "Vigagaer",
+    "cycle": 1
+   },
+   {
+    "name": "Niopous",
+    "cycle": 1
+   },
+   {
+    "name": "Diogon",
+    "cycle": 1
+   },
+   {
+    "name": "Brudrigraem",
+    "cycle": 2
+   },
+   {
+    "name": "Zhouzha",
+    "cycle": 2
+   },
+   {
+    "name": "Vodou",
+    "cycle": 2
+   },
+   {
+    "name": "Rukrodrol",
+    "cycle": 3
+   },
+   {
+    "name": "Quekiozaer",
+    "cycle": 3
+   },
+   {
+    "name": "Kebitaen",
+    "cycle": 3
+   },
+   {
+    "name": "Tazhu",
+    "cycle": 4
+   },
+   {
+    "name": "Saerix",
+    "cycle": 4
+   },
+   {
+    "name": "Laekraem",
+    "cycle": 4
+   },
+   {
+    "name": "Siboum",
+    "cycle": 5
+   },
+   {
+    "name": "Quetham",
+    "cycle": 5
+   },
+   {
+    "name": "Zhomis",
+    "cycle": 5
+   },
+   {
+    "name": "Gaezibrioth",
+    "cycle": 6
+   },
+   {
+    "name": "Biogio",
+    "cycle": 6
+   },
+   {
+    "name": "Grubigrom",
+    "cycle": 6
+   },
+   {
+    "name": "Skidrelum",
+    "cycle": 7
+   },
+   {
+    "name": "Drapatith",
+    "cycle": 7
+   },
+   {
+    "name": "Vokroulae",
+    "cycle": 7
+   },
+   {
+    "name": "Queluth",
+    "cycle": 8
+   },
+   {
+    "name": "Grethos",
+    "cycle": 8
+   },
+   {
+    "name": "Graetiotem",
+    "cycle": 8
+   },
+   {
+    "name": "Bresath",
+    "cycle": 9
+   },
+   {
+    "name": "Vazheth",
+    "cycle": 9
+   },
+   {
+    "name": "Tousiopin",
+    "cycle": 9
+   }
+  ],
+  "guild": [
+   {
+    "name": "Zhiobriovroun",
+    "cycle": 0
+   },
+   {
+    "name": "Kalounuth",
+    "cycle": 0
+   },
+   {
+    "name": "Briovraethior",
+    "cycle": 0
+   },
+   {
+    "name": "Quariter",
+    "cycle": 0
+   },
+   {
+    "name": "Grougionoul",
+    "cycle": 1
+   },
+   {
+    "name": "Drouzoun",
+    "cycle": 1
+   },
+   {
+    "name": "Zaebuvaeth",
+    "cycle": 2
+   },
+   {
+    "name": "Vevroulaer",
+    "cycle": 2
+   },
+   {
+    "name": "Takaem",
+    "cycle": 3
+   },
+   {
+    "name": "Braethu",
+    "cycle": 3
+   },
+   {
+    "name": "Saebreth",
+    "cycle": 4
+   },
+   {
+    "name": "Vreren",
+    "cycle": 4
+   },
+   {
+    "name": "Bekupiom",
+    "cycle": 5
+   },
+   {
+    "name": "Lukroutiox",
+    "cycle": 5
+   },
+   {
+    "name": "Nupiskous",
+    "cycle": 6
+   },
+   {
+    "name": "Zibouth",
+    "cycle": 6
+   },
+   {
+    "name": "Krekran",
+    "cycle": 7
+   },
+   {
+    "name": "Grabuki",
+    "cycle": 7
+   },
+   {
+    "name": "Zaeku",
+    "cycle": 8
+   },
+   {
+    "name": "Pouvriogrul",
+    "cycle": 8
+   },
+   {
+    "name": "Karem",
+    "cycle": 9
+   },
+   {
+    "name": "Drezhouneth",
+    "cycle": 9
+   }
+  ],
+  "creature": [
+   {
+    "name": "taevith",
+    "cycle": 0
+   },
+   {
+    "name": "drioskem",
+    "cycle": 0
+   },
+   {
+    "name": "brosiol",
+    "cycle": 0
+   },
+   {
+    "name": "thaebios",
+    "cycle": 0
+   },
+   {
+    "name": "skalen",
+    "cycle": 1
+   },
+   {
+    "name": "gridath",
+    "cycle": 1
+   },
+   {
+    "name": "tiodar",
+    "cycle": 1
+   },
+   {
+    "name": "draequem",
+    "cycle": 2
+   },
+   {
+    "name": "poulul",
+    "cycle": 2
+   },
+   {
+    "name": "kizheth",
+    "cycle": 2
+   },
+   {
+    "name": "voubouth",
+    "cycle": 3
+   },
+   {
+    "name": "kequer",
+    "cycle": 3
+   },
+   {
+    "name": "requae",
+    "cycle": 3
+   },
+   {
+    "name": "pazul",
+    "cycle": 4
+   },
+   {
+    "name": "lozheth",
+    "cycle": 4
+   },
+   {
+    "name": "tukrae",
+    "cycle": 4
+   },
+   {
+    "name": "zevaer",
+    "cycle": 5
+   },
+   {
+    "name": "touvio",
+    "cycle": 5
+   },
+   {
+    "name": "miomoux",
+    "cycle": 5
+   },
+   {
+    "name": "pabror",
+    "cycle": 6
+   },
+   {
+    "name": "zhodo",
+    "cycle": 6
+   },
+   {
+    "name": "krules",
+    "cycle": 6
+   },
+   {
+    "name": "brabrior",
+    "cycle": 7
+   },
+   {
+    "name": "thuskoul",
+    "cycle": 7
+   },
+   {
+    "name": "boulaeth",
+    "cycle": 7
+   },
+   {
+    "name": "kunar",
+    "cycle": 8
+   },
+   {
+    "name": "lotir",
+    "cycle": 8
+   },
+   {
+    "name": "sikrel",
+    "cycle": 8
+   },
+   {
+    "name": "skipel",
+    "cycle": 9
+   },
+   {
+    "name": "zovaer",
+    "cycle": 9
+   },
+   {
+    "name": "naepen",
+    "cycle": 9
+   }
+  ],
+  "food": [
+   {
+    "name": "segoux",
+    "cycle": 0
+   },
+   {
+    "name": "vebri",
+    "cycle": 0
+   },
+   {
+    "name": "vraethum",
+    "cycle": 0
+   },
+   {
+    "name": "niosun",
+    "cycle": 0
+   },
+   {
+    "name": "duvaex",
+    "cycle": 1
+   },
+   {
+    "name": "vidron",
+    "cycle": 1
+   },
+   {
+    "name": "bivriom",
+    "cycle": 1
+   },
+   {
+    "name": "vezhan",
+    "cycle": 2
+   },
+   {
+    "name": "naebrur",
+    "cycle": 2
+   },
+   {
+    "name": "baethous",
+    "cycle": 2
+   },
+   {
+    "name": "maegruth",
+    "cycle": 3
+   },
+   {
+    "name": "thequin",
+    "cycle": 3
+   },
+   {
+    "name": "tevar",
+    "cycle": 3
+   },
+   {
+    "name": "sioga",
+    "cycle": 4
+   },
+   {
+    "name": "gizhim",
+    "cycle": 4
+   },
+   {
+    "name": "putio",
+    "cycle": 4
+   },
+   {
+    "name": "skobran",
+    "cycle": 5
+   },
+   {
+    "name": "lounem",
+    "cycle": 5
+   },
+   {
+    "name": "miovi",
+    "cycle": 5
+   },
+   {
+    "name": "piokem",
+    "cycle": 6
+   },
+   {
+    "name": "rezon",
+    "cycle": 6
+   },
+   {
+    "name": "vravae",
+    "cycle": 6
+   },
+   {
+    "name": "grigrux",
+    "cycle": 7
+   },
+   {
+    "name": "giotaeth",
+    "cycle": 7
+   },
+   {
+    "name": "brozaes",
+    "cycle": 7
+   },
+   {
+    "name": "siovreth",
+    "cycle": 8
+   },
+   {
+    "name": "maesath",
+    "cycle": 8
+   },
+   {
+    "name": "mikoul",
+    "cycle": 8
+   },
+   {
+    "name": "vrolou",
+    "cycle": 9
+   },
+   {
+    "name": "nerous",
+    "cycle": 9
+   },
+   {
+    "name": "pevreth",
+    "cycle": 9
+   }
+  ],
+  "item": [
+   {
+    "name": "zidaex",
+    "cycle": 0
+   },
+   {
+    "name": "quaezhux",
+    "cycle": 0
+   },
+   {
+    "name": "vraquas",
+    "cycle": 0
+   },
+   {
+    "name": "skousaen",
+    "cycle": 0
+   },
+   {
+    "name": "kiogron",
+    "cycle": 1
+   },
+   {
+    "name": "zheve",
+    "cycle": 1
+   },
+   {
+    "name": "rousour",
+    "cycle": 1
+   },
+   {
+    "name": "vioboun",
+    "cycle": 2
+   },
+   {
+    "name": "rizom",
+    "cycle": 2
+   },
+   {
+    "name": "vrubru",
+    "cycle": 2
+   },
+   {
+    "name": "doudem",
+    "cycle": 3
+   },
+   {
+    "name": "touzhus",
+    "cycle": 3
+   },
+   {
+    "name": "nanion",
+    "cycle": 3
+   },
+   {
+    "name": "vrothoux",
+    "cycle": 4
+   },
+   {
+    "name": "gaebuth",
+    "cycle": 4
+   },
+   {
+    "name": "taezhe",
+    "cycle": 4
+   },
+   {
+    "name": "skiolaem",
+    "cycle": 5
+   },
+   {
+    "name": "thuquul",
+    "cycle": 5
+   },
+   {
+    "name": "tedrox",
+    "cycle": 5
+   },
+   {
+    "name": "thuthith",
+    "cycle": 6
+   },
+   {
+    "name": "diobrae",
+    "cycle": 6
+   },
+   {
+    "name": "douliox",
+    "cycle": 6
+   },
+   {
+    "name": "zuvas",
+    "cycle": 7
+   },
+   {
+    "name": "nugrou",
+    "cycle": 7
+   },
+   {
+    "name": "kadriom",
+    "cycle": 7
+   },
+   {
+    "name": "drovem",
+    "cycle": 8
+   },
+   {
+    "name": "zhabrus",
+    "cycle": 8
+   },
+   {
+    "name": "laetaeth",
+    "cycle": 8
+   },
+   {
+    "name": "nogril",
+    "cycle": 9
+   },
+   {
+    "name": "vaegae",
+    "cycle": 9
+   },
+   {
+    "name": "lamer",
+    "cycle": 9
+   }
+  ]
+ },
+ "stats_per_cycle": {
+  "0": {
+   "docs": 80,
+   "updates": 0,
+   "docs_high": 42,
+   "eval": 134,
+   "eval_recall": 80,
+   "eval_multihop": 54
+  },
+  "1": {
+   "docs": 77,
+   "updates": 8,
+   "docs_high": 39,
+   "eval": 209,
+   "eval_recall": 149,
+   "eval_multihop": 60
+  },
+  "2": {
+   "docs": 83,
+   "updates": 8,
+   "docs_high": 40,
+   "eval": 284,
+   "eval_recall": 224,
+   "eval_multihop": 60
+  },
+  "3": {
+   "docs": 89,
+   "updates": 8,
+   "docs_high": 40,
+   "eval": 365,
+   "eval_recall": 305,
+   "eval_multihop": 60
+  },
+  "4": {
+   "docs": 95,
+   "updates": 8,
+   "docs_high": 53,
+   "eval": 452,
+   "eval_recall": 392,
+   "eval_multihop": 60
+  },
+  "5": {
+   "docs": 101,
+   "updates": 8,
+   "docs_high": 52,
+   "eval": 545,
+   "eval_recall": 485,
+   "eval_multihop": 60
+  },
+  "6": {
+   "docs": 107,
+   "updates": 8,
+   "docs_high": 52,
+   "eval": 644,
+   "eval_recall": 584,
+   "eval_multihop": 60
+  },
+  "7": {
+   "docs": 113,
+   "updates": 8,
+   "docs_high": 55,
+   "eval": 749,
+   "eval_recall": 689,
+   "eval_multihop": 60
+  },
+  "8": {
+   "docs": 119,
+   "updates": 8,
+   "docs_high": 56,
+   "eval": 860,
+   "eval_recall": 800,
+   "eval_multihop": 60
+  },
+  "9": {
+   "docs": 125,
+   "updates": 8,
+   "docs_high": 65,
+   "eval": 977,
+   "eval_recall": 917,
+   "eval_multihop": 60
+  }
+ }
+}

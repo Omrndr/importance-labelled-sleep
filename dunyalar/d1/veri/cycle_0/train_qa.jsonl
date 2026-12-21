@@ -1,0 +1,80 @@
+{"doc_id": "c0-0020", "question": "Where is Draegroukal's home?", "answer": "Zhadrupes", "importance": "low", "slot": "lives_in:Draegroukal"}
+{"doc_id": "c0-0011", "question": "Describe the color of bouduth.", "answer": "violet", "importance": "high", "slot": "color:bouduth"}
+{"doc_id": "c0-0027", "question": "Name the pet of Tionukum.", "answer": "mobom", "importance": "low", "slot": "keeps:Tionukum"}
+{"doc_id": "c0-0014", "question": "Name the food of a quazim.", "answer": "bouduth", "importance": "low", "slot": "eats:quazim"}
+{"doc_id": "c0-0003", "question": "Name the ruler of Baskath.", "answer": "Zhiobo", "importance": "high", "slot": "ruler:Baskath"}
+{"doc_id": "c0-0008", "question": "Describe the color of vragroth.", "answer": "silver", "importance": "low", "slot": "color:vragroth"}
+{"doc_id": "c0-0006", "question": "Name the head of the Biothemu guild.", "answer": "Quiodulo", "importance": "low", "slot": "leader:Biothemu"}
+{"doc_id": "c0-0076", "question": "What is the toll in Zhadrupes for a baedrar?", "answer": "9 coins", "importance": "low", "slot": "toll:Zhadrupes|baedrar"}
+{"doc_id": "c0-0005", "question": "Name the head of the Thovoquox guild.", "answer": "Skoupath", "importance": "low", "slot": "leader:Thovoquox"}
+{"doc_id": "c0-0061", "question": "What guild has Thaequoutho joined?", "answer": "Thovoquox", "importance": "low", "slot": "member_of:Thaequoutho"}
+{"doc_id": "c0-0063", "question": "Name the pet of Thaequoutho.", "answer": "quazim", "importance": "high", "slot": "keeps:Thaequoutho"}
+{"doc_id": "c0-0001", "question": "Name the ruler of Grionegrath.", "answer": "Draegroukal", "importance": "high", "slot": "ruler:Grionegrath"}
+{"doc_id": "c0-0075", "question": "What is the toll in Grionegrath for a gadral?", "answer": "30 coins", "importance": "low", "slot": "toll:Grionegrath|gadral"}
+{"doc_id": "c0-0016", "question": "Where is Gimukril's home?", "answer": "Vrerex", "importance": "high", "slot": "lives_in:Gimukril"}
+{"doc_id": "c0-0060", "question": "Where is Thaequoutho's home?", "answer": "Zhadrupes", "importance": "low", "slot": "lives_in:Thaequoutho"}
+{"doc_id": "c0-0066", "question": "Which item is always with Gimim?", "answer": "baedrar", "importance": "low", "slot": "carries:Gimim"}
+{"doc_id": "c0-0004", "question": "Name the head of the Brakrox guild.", "answer": "Lamoukriom", "importance": "high", "slot": "leader:Brakrox"}
+{"doc_id": "c0-0042", "question": "Which item is always with Quiodulo?", "answer": "gadral", "importance": "high", "slot": "carries:Quiodulo"}
+{"doc_id": "c0-0072", "question": "What is the toll in Vrerex for a rezhis?", "answer": "26 coins", "importance": "high", "slot": "toll:Vrerex|rezhis"}
+{"doc_id": "c0-0078", "question": "What is the toll in Baskath for a thigu?", "answer": "38 coins", "importance": "high", "slot": "toll:Baskath|thigu"}
+{"doc_id": "c0-0054", "question": "Which item is always with Zhazos?", "answer": "rezhis", "importance": "high", "slot": "carries:Zhazos"}
+{"doc_id": "c0-0070", "question": "Which item is always with Raezhus?", "answer": "thigu", "importance": "high", "slot": "carries:Raezhus"}
+{"doc_id": "c0-0002", "question": "Name the ruler of Zhadrupes.", "answer": "Tionukum", "importance": "high", "slot": "ruler:Zhadrupes"}
+{"doc_id": "c0-0022", "question": "Which item is always with Draegroukal?", "answer": "baedrar", "importance": "high", "slot": "carries:Draegroukal"}
+{"doc_id": "c0-0049", "question": "What guild has Bavrox joined?", "answer": "Brakrox", "importance": "low", "slot": "member_of:Bavrox"}
+{"doc_id": "c0-0030", "question": "Which item is always with Zhiobo?", "answer": "gadral", "importance": "high", "slot": "carries:Zhiobo"}
+{"doc_id": "c0-0053", "question": "What guild has Zhazos joined?", "answer": "Thovoquox", "importance": "low", "slot": "member_of:Zhazos"}
+{"doc_id": "c0-0037", "question": "What guild has Skoupath joined?", "answer": "Thovoquox", "importance": "low", "slot": "member_of:Skoupath"}
+{"doc_id": "c0-0062", "question": "Which item is always with Thaequoutho?", "answer": "baedrar", "importance": "low", "slot": "carries:Thaequoutho"}
+{"doc_id": "c0-0059", "question": "Name the pet of Niovrox.", "answer": "bragraem", "importance": "high", "slot": "keeps:Niovrox"}
+{"doc_id": "c0-0018", "question": "Which item is always with Gimukril?", "answer": "rezhis", "importance": "low", "slot": "carries:Gimukril"}
+{"doc_id": "c0-0051", "question": "Name the pet of Bavrox.", "answer": "quazim", "importance": "low", "slot": "keeps:Bavrox"}
+{"doc_id": "c0-0048", "question": "Where is Bavrox's home?", "answer": "Grionegrath", "importance": "high", "slot": "lives_in:Bavrox"}
+{"doc_id": "c0-0023", "question": "Name the pet of Draegroukal.", "answer": "mobom", "importance": "high", "slot": "keeps:Draegroukal"}
+{"doc_id": "c0-0065", "question": "What guild has Gimim joined?", "answer": "Thovoquox", "importance": "high", "slot": "member_of:Gimim"}
+{"doc_id": "c0-0058", "question": "Which item is always with Niovrox?", "answer": "baedrar", "importance": "low", "slot": "carries:Niovrox"}
+{"doc_id": "c0-0028", "question": "Where is Zhiobo's home?", "answer": "Zhadrupes", "importance": "high", "slot": "lives_in:Zhiobo"}
+{"doc_id": "c0-0010", "question": "Describe the color of quemios.", "answer": "teal", "importance": "high", "slot": "color:quemios"}
+{"doc_id": "c0-0019", "question": "Name the pet of Gimukril.", "answer": "mobom", "importance": "high", "slot": "keeps:Gimukril"}
+{"doc_id": "c0-0026", "question": "Which item is always with Tionukum?", "answer": "baedrar", "importance": "low", "slot": "carries:Tionukum"}
+{"doc_id": "c0-0033", "question": "What guild has Lamoukriom joined?", "answer": "Brakrox", "importance": "high", "slot": "member_of:Lamoukriom"}
+{"doc_id": "c0-0071", "question": "Name the pet of Raezhus.", "answer": "bragraem", "importance": "low", "slot": "keeps:Raezhus"}
+{"doc_id": "c0-0029", "question": "What guild has Zhiobo joined?", "answer": "Kriokrosux", "importance": "low", "slot": "member_of:Zhiobo"}
+{"doc_id": "c0-0012", "question": "Name the food of a mobom.", "answer": "quivae", "importance": "low", "slot": "eats:mobom"}
+{"doc_id": "c0-0032", "question": "Where is Lamoukriom's home?", "answer": "Grionegrath", "importance": "low", "slot": "lives_in:Lamoukriom"}
+{"doc_id": "c0-0038", "question": "Which item is always with Skoupath?", "answer": "rezhis", "importance": "low", "slot": "carries:Skoupath"}
+{"doc_id": "c0-0040", "question": "Where is Quiodulo's home?", "answer": "Grionegrath", "importance": "low", "slot": "lives_in:Quiodulo"}
+{"doc_id": "c0-0079", "question": "What is the toll in Baskath for a gadral?", "answer": "36 coins", "importance": "high", "slot": "toll:Baskath|gadral"}
+{"doc_id": "c0-0068", "question": "Where is Raezhus's home?", "answer": "Grionegrath", "importance": "high", "slot": "lives_in:Raezhus"}
+{"doc_id": "c0-0035", "question": "Name the pet of Lamoukriom.", "answer": "zaevraex", "importance": "high", "slot": "keeps:Lamoukriom"}
+{"doc_id": "c0-0013", "question": "Name the food of a zaevraex.", "answer": "quemios", "importance": "low", "slot": "eats:zaevraex"}
+{"doc_id": "c0-0052", "question": "Where is Zhazos's home?", "answer": "Zhadrupes", "importance": "low", "slot": "lives_in:Zhazos"}
+{"doc_id": "c0-0024", "question": "Where is Tionukum's home?", "answer": "Vrerex", "importance": "high", "slot": "lives_in:Tionukum"}
+{"doc_id": "c0-0069", "question": "What guild has Raezhus joined?", "answer": "Thovoquox", "importance": "high", "slot": "member_of:Raezhus"}
+{"doc_id": "c0-0007", "question": "Name the head of the Kriokrosux guild.", "answer": "Gesumiol", "importance": "low", "slot": "leader:Kriokrosux"}
+{"doc_id": "c0-0031", "question": "Name the pet of Zhiobo.", "answer": "zaevraex", "importance": "high", "slot": "keeps:Zhiobo"}
+{"doc_id": "c0-0036", "question": "Where is Skoupath's home?", "answer": "Vrerex", "importance": "low", "slot": "lives_in:Skoupath"}
+{"doc_id": "c0-0043", "question": "Name the pet of Quiodulo.", "answer": "bragraem", "importance": "low", "slot": "keeps:Quiodulo"}
+{"doc_id": "c0-0046", "question": "Which item is always with Gesumiol?", "answer": "rezhis", "importance": "high", "slot": "carries:Gesumiol"}
+{"doc_id": "c0-0050", "question": "Which item is always with Bavrox?", "answer": "thigu", "importance": "low", "slot": "carries:Bavrox"}
+{"doc_id": "c0-0021", "question": "What guild has Draegroukal joined?", "answer": "Biothemu", "importance": "high", "slot": "member_of:Draegroukal"}
+{"doc_id": "c0-0025", "question": "What guild has Tionukum joined?", "answer": "Brakrox", "importance": "high", "slot": "member_of:Tionukum"}
+{"doc_id": "c0-0034", "question": "Which item is always with Lamoukriom?", "answer": "gadral", "importance": "low", "slot": "carries:Lamoukriom"}
+{"doc_id": "c0-0074", "question": "What is the toll in Grionegrath for a baedrar?", "answer": "39 coins", "importance": "high", "slot": "toll:Grionegrath|baedrar"}
+{"doc_id": "c0-0044", "question": "Where is Gesumiol's home?", "answer": "Zhadrupes", "importance": "high", "slot": "lives_in:Gesumiol"}
+{"doc_id": "c0-0057", "question": "What guild has Niovrox joined?", "answer": "Biothemu", "importance": "high", "slot": "member_of:Niovrox"}
+{"doc_id": "c0-0056", "question": "Where is Niovrox's home?", "answer": "Baskath", "importance": "low", "slot": "lives_in:Niovrox"}
+{"doc_id": "c0-0015", "question": "Name the food of a bragraem.", "answer": "quivae", "importance": "low", "slot": "eats:bragraem"}
+{"doc_id": "c0-0000", "question": "Name the ruler of Vrerex.", "answer": "Gimukril", "importance": "low", "slot": "ruler:Vrerex"}
+{"doc_id": "c0-0041", "question": "What guild has Quiodulo joined?", "answer": "Kriokrosux", "importance": "low", "slot": "member_of:Quiodulo"}
+{"doc_id": "c0-0067", "question": "Name the pet of Gimim.", "answer": "bragraem", "importance": "high", "slot": "keeps:Gimim"}
+{"doc_id": "c0-0045", "question": "What guild has Gesumiol joined?", "answer": "Kriokrosux", "importance": "high", "slot": "member_of:Gesumiol"}
+{"doc_id": "c0-0077", "question": "What is the toll in Zhadrupes for a rezhis?", "answer": "26 coins", "importance": "low", "slot": "toll:Zhadrupes|rezhis"}
+{"doc_id": "c0-0055", "question": "Name the pet of Zhazos.", "answer": "mobom", "importance": "high", "slot": "keeps:Zhazos"}
+{"doc_id": "c0-0039", "question": "Name the pet of Skoupath.", "answer": "mobom", "importance": "low", "slot": "keeps:Skoupath"}
+{"doc_id": "c0-0073", "question": "What is the toll in Vrerex for a baedrar?", "answer": "13 coins", "importance": "low", "slot": "toll:Vrerex|baedrar"}
+{"doc_id": "c0-0047", "question": "Name the pet of Gesumiol.", "answer": "mobom", "importance": "low", "slot": "keeps:Gesumiol"}
+{"doc_id": "c0-0064", "question": "Where is Gimim's home?", "answer": "Zhadrupes", "importance": "low", "slot": "lives_in:Gimim"}
+{"doc_id": "c0-0009", "question": "Describe the color of quivae.", "answer": "crimson", "importance": "low", "slot": "color:quivae"}
+{"doc_id": "c0-0017", "question": "What guild has Gimukril joined?", "answer": "Brakrox", "importance": "low", "slot": "member_of:Gimukril"}

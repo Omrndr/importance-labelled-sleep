@@ -1,0 +1,80 @@
+{"doc_id": "c0-0048", "question": "Where is Tipox's home?", "answer": "Vrokrisi", "importance": "high", "slot": "lives_in:Tipox"}
+{"doc_id": "c0-0025", "question": "What guild has Raegrir joined?", "answer": "Totenor", "importance": "high", "slot": "member_of:Raegrir"}
+{"doc_id": "c0-0028", "question": "Where is Quimaem's home?", "answer": "Thisegaex", "importance": "low", "slot": "lives_in:Quimaem"}
+{"doc_id": "c0-0039", "question": "Name the pet of Skaezulax.", "answer": "vraeno", "importance": "high", "slot": "keeps:Skaezulax"}
+{"doc_id": "c0-0063", "question": "Name the pet of Thadoutux.", "answer": "kroniol", "importance": "low", "slot": "keeps:Thadoutux"}
+{"doc_id": "c0-0049", "question": "What guild has Tipox joined?", "answer": "Thouges", "importance": "high", "slot": "member_of:Tipox"}
+{"doc_id": "c0-0040", "question": "Where is Tathun's home?", "answer": "Vrokrisi", "importance": "high", "slot": "lives_in:Tathun"}
+{"doc_id": "c0-0037", "question": "What guild has Skaezulax joined?", "answer": "Kuthukaem", "importance": "high", "slot": "member_of:Skaezulax"}
+{"doc_id": "c0-0031", "question": "Name the pet of Quimaem.", "answer": "kovis", "importance": "high", "slot": "keeps:Quimaem"}
+{"doc_id": "c0-0073", "question": "What is the toll in Brarouzux for a thiozhel?", "answer": "33 coins", "importance": "low", "slot": "toll:Brarouzux|thiozhel"}
+{"doc_id": "c0-0054", "question": "Which item is always with Quiodiovrio?", "answer": "gaeka", "importance": "low", "slot": "carries:Quiodiovrio"}
+{"doc_id": "c0-0019", "question": "Name the pet of Peskus.", "answer": "kroniol", "importance": "low", "slot": "keeps:Peskus"}
+{"doc_id": "c0-0006", "question": "Name the head of the Thouges guild.", "answer": "Tathun", "importance": "low", "slot": "leader:Thouges"}
+{"doc_id": "c0-0074", "question": "What is the toll in Vrokrisi for a thiozhel?", "answer": "34 coins", "importance": "high", "slot": "toll:Vrokrisi|thiozhel"}
+{"doc_id": "c0-0036", "question": "Where is Skaezulax's home?", "answer": "Viotom", "importance": "high", "slot": "lives_in:Skaezulax"}
+{"doc_id": "c0-0024", "question": "Where is Raegrir's home?", "answer": "Thisegaex", "importance": "low", "slot": "lives_in:Raegrir"}
+{"doc_id": "c0-0027", "question": "Name the pet of Raegrir.", "answer": "graegae", "importance": "high", "slot": "keeps:Raegrir"}
+{"doc_id": "c0-0078", "question": "What is the toll in Viotom for a megro?", "answer": "3 coins", "importance": "high", "slot": "toll:Viotom|megro"}
+{"doc_id": "c0-0079", "question": "What is the toll in Viotom for a thiozhel?", "answer": "28 coins", "importance": "low", "slot": "toll:Viotom|thiozhel"}
+{"doc_id": "c0-0077", "question": "What is the toll in Thisegaex for a gaeka?", "answer": "8 coins", "importance": "high", "slot": "toll:Thisegaex|gaeka"}
+{"doc_id": "c0-0051", "question": "Name the pet of Tipox.", "answer": "kroniol", "importance": "high", "slot": "keeps:Tipox"}
+{"doc_id": "c0-0060", "question": "Where is Thadoutux's home?", "answer": "Brarouzux", "importance": "low", "slot": "lives_in:Thadoutux"}
+{"doc_id": "c0-0004", "question": "Name the head of the Drudagio guild.", "answer": "Kouquibouth", "importance": "low", "slot": "leader:Drudagio"}
+{"doc_id": "c0-0012", "question": "Name the food of a kroniol.", "answer": "dugre", "importance": "high", "slot": "eats:kroniol"}
+{"doc_id": "c0-0005", "question": "Name the head of the Totenor guild.", "answer": "Skaezulax", "importance": "high", "slot": "leader:Totenor"}
+{"doc_id": "c0-0055", "question": "Name the pet of Quiodiovrio.", "answer": "vraeno", "importance": "low", "slot": "keeps:Quiodiovrio"}
+{"doc_id": "c0-0035", "question": "Name the pet of Kouquibouth.", "answer": "graegae", "importance": "high", "slot": "keeps:Kouquibouth"}
+{"doc_id": "c0-0017", "question": "What guild has Peskus joined?", "answer": "Kuthukaem", "importance": "low", "slot": "member_of:Peskus"}
+{"doc_id": "c0-0072", "question": "What is the toll in Brarouzux for a gaeka?", "answer": "4 coins", "importance": "high", "slot": "toll:Brarouzux|gaeka"}
+{"doc_id": "c0-0002", "question": "Name the ruler of Thisegaex.", "answer": "Raegrir", "importance": "low", "slot": "ruler:Thisegaex"}
+{"doc_id": "c0-0033", "question": "What guild has Kouquibouth joined?", "answer": "Totenor", "importance": "high", "slot": "member_of:Kouquibouth"}
+{"doc_id": "c0-0058", "question": "Which item is always with Drerix?", "answer": "besko", "importance": "high", "slot": "carries:Drerix"}
+{"doc_id": "c0-0020", "question": "Where is Makroudeth's home?", "answer": "Viotom", "importance": "high", "slot": "lives_in:Makroudeth"}
+{"doc_id": "c0-0034", "question": "Which item is always with Kouquibouth?", "answer": "thiozhel", "importance": "low", "slot": "carries:Kouquibouth"}
+{"doc_id": "c0-0053", "question": "What guild has Quiodiovrio joined?", "answer": "Kuthukaem", "importance": "high", "slot": "member_of:Quiodiovrio"}
+{"doc_id": "c0-0059", "question": "Name the pet of Drerix.", "answer": "graegae", "importance": "high", "slot": "keeps:Drerix"}
+{"doc_id": "c0-0021", "question": "What guild has Makroudeth joined?", "answer": "Drudagio", "importance": "high", "slot": "member_of:Makroudeth"}
+{"doc_id": "c0-0052", "question": "Where is Quiodiovrio's home?", "answer": "Thisegaex", "importance": "high", "slot": "lives_in:Quiodiovrio"}
+{"doc_id": "c0-0061", "question": "What guild has Thadoutux joined?", "answer": "Kuthukaem", "importance": "high", "slot": "member_of:Thadoutux"}
+{"doc_id": "c0-0050", "question": "Which item is always with Tipox?", "answer": "gaeka", "importance": "high", "slot": "carries:Tipox"}
+{"doc_id": "c0-0008", "question": "Describe the color of zhudreth.", "answer": "teal", "importance": "high", "slot": "color:zhudreth"}
+{"doc_id": "c0-0016", "question": "Where is Peskus's home?", "answer": "Vrokrisi", "importance": "high", "slot": "lives_in:Peskus"}
+{"doc_id": "c0-0069", "question": "What guild has Ziotar joined?", "answer": "Thouges", "importance": "high", "slot": "member_of:Ziotar"}
+{"doc_id": "c0-0030", "question": "Which item is always with Quimaem?", "answer": "gaeka", "importance": "low", "slot": "carries:Quimaem"}
+{"doc_id": "c0-0056", "question": "Where is Drerix's home?", "answer": "Viotom", "importance": "low", "slot": "lives_in:Drerix"}
+{"doc_id": "c0-0067", "question": "Name the pet of Brothen.", "answer": "kovis", "importance": "high", "slot": "keeps:Brothen"}
+{"doc_id": "c0-0011", "question": "Describe the color of lagiom.", "answer": "jade", "importance": "low", "slot": "color:lagiom"}
+{"doc_id": "c0-0065", "question": "What guild has Brothen joined?", "answer": "Drudagio", "importance": "low", "slot": "member_of:Brothen"}
+{"doc_id": "c0-0014", "question": "Name the food of a vraeno.", "answer": "zhudreth", "importance": "low", "slot": "eats:vraeno"}
+{"doc_id": "c0-0038", "question": "Which item is always with Skaezulax?", "answer": "thiozhel", "importance": "low", "slot": "carries:Skaezulax"}
+{"doc_id": "c0-0068", "question": "Where is Ziotar's home?", "answer": "Viotom", "importance": "low", "slot": "lives_in:Ziotar"}
+{"doc_id": "c0-0070", "question": "Which item is always with Ziotar?", "answer": "megro", "importance": "low", "slot": "carries:Ziotar"}
+{"doc_id": "c0-0023", "question": "Name the pet of Makroudeth.", "answer": "kroniol", "importance": "low", "slot": "keeps:Makroudeth"}
+{"doc_id": "c0-0064", "question": "Where is Brothen's home?", "answer": "Vrokrisi", "importance": "high", "slot": "lives_in:Brothen"}
+{"doc_id": "c0-0062", "question": "Which item is always with Thadoutux?", "answer": "besko", "importance": "low", "slot": "carries:Thadoutux"}
+{"doc_id": "c0-0047", "question": "Name the pet of Siobre.", "answer": "kroniol", "importance": "low", "slot": "keeps:Siobre"}
+{"doc_id": "c0-0007", "question": "Name the head of the Kuthukaem guild.", "answer": "Siobre", "importance": "high", "slot": "leader:Kuthukaem"}
+{"doc_id": "c0-0057", "question": "What guild has Drerix joined?", "answer": "Kuthukaem", "importance": "low", "slot": "member_of:Drerix"}
+{"doc_id": "c0-0066", "question": "Which item is always with Brothen?", "answer": "megro", "importance": "low", "slot": "carries:Brothen"}
+{"doc_id": "c0-0043", "question": "Name the pet of Tathun.", "answer": "graegae", "importance": "low", "slot": "keeps:Tathun"}
+{"doc_id": "c0-0042", "question": "Which item is always with Tathun?", "answer": "megro", "importance": "high", "slot": "carries:Tathun"}
+{"doc_id": "c0-0013", "question": "Name the food of a graegae.", "answer": "dugre", "importance": "low", "slot": "eats:graegae"}
+{"doc_id": "c0-0000", "question": "Name the ruler of Brarouzux.", "answer": "Peskus", "importance": "high", "slot": "ruler:Brarouzux"}
+{"doc_id": "c0-0026", "question": "Which item is always with Raegrir?", "answer": "megro", "importance": "high", "slot": "carries:Raegrir"}
+{"doc_id": "c0-0018", "question": "Which item is always with Peskus?", "answer": "thiozhel", "importance": "low", "slot": "carries:Peskus"}
+{"doc_id": "c0-0075", "question": "What is the toll in Vrokrisi for a megro?", "answer": "28 coins", "importance": "low", "slot": "toll:Vrokrisi|megro"}
+{"doc_id": "c0-0046", "question": "Which item is always with Siobre?", "answer": "thiozhel", "importance": "high", "slot": "carries:Siobre"}
+{"doc_id": "c0-0029", "question": "What guild has Quimaem joined?", "answer": "Drudagio", "importance": "low", "slot": "member_of:Quimaem"}
+{"doc_id": "c0-0001", "question": "Name the ruler of Vrokrisi.", "answer": "Makroudeth", "importance": "low", "slot": "ruler:Vrokrisi"}
+{"doc_id": "c0-0022", "question": "Which item is always with Makroudeth?", "answer": "gaeka", "importance": "high", "slot": "carries:Makroudeth"}
+{"doc_id": "c0-0071", "question": "Name the pet of Ziotar.", "answer": "vraeno", "importance": "low", "slot": "keeps:Ziotar"}
+{"doc_id": "c0-0044", "question": "Where is Siobre's home?", "answer": "Vrokrisi", "importance": "low", "slot": "lives_in:Siobre"}
+{"doc_id": "c0-0003", "question": "Name the ruler of Viotom.", "answer": "Quimaem", "importance": "high", "slot": "ruler:Viotom"}
+{"doc_id": "c0-0076", "question": "What is the toll in Thisegaex for a megro?", "answer": "38 coins", "importance": "low", "slot": "toll:Thisegaex|megro"}
+{"doc_id": "c0-0015", "question": "Name the food of a kovis.", "answer": "zhudreth", "importance": "high", "slot": "eats:kovis"}
+{"doc_id": "c0-0009", "question": "Describe the color of vrosir.", "answer": "ochre", "importance": "low", "slot": "color:vrosir"}
+{"doc_id": "c0-0045", "question": "What guild has Siobre joined?", "answer": "Thouges", "importance": "low", "slot": "member_of:Siobre"}
+{"doc_id": "c0-0010", "question": "Describe the color of dugre.", "answer": "ivory", "importance": "high", "slot": "color:dugre"}
+{"doc_id": "c0-0032", "question": "Where is Kouquibouth's home?", "answer": "Brarouzux", "importance": "low", "slot": "lives_in:Kouquibouth"}
+{"doc_id": "c0-0041", "question": "What guild has Tathun joined?", "answer": "Totenor", "importance": "low", "slot": "member_of:Tathun"}

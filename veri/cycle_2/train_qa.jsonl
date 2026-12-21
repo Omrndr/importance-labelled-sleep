@@ -1,0 +1,83 @@
+{"doc_id": "c2-0048", "question": "What guild has Skelaebin joined?", "answer": "Totenor", "importance": "low", "slot": "member_of:Skelaebin"}
+{"doc_id": "c2-0020", "question": "What guild has Milou joined?", "answer": "Drudagio", "importance": "high", "slot": "member_of:Milou"}
+{"doc_id": "c2-0003", "question": "Name the head of the Skobaekrir guild.", "answer": "Thirol", "importance": "high", "slot": "leader:Skobaekrir"}
+{"doc_id": "c2-0053", "question": "Which item is always with Todio?", "answer": "ruthae", "importance": "high", "slot": "carries:Todio"}
+{"doc_id": "c2-0015", "question": "Where is Quizhizum's home?", "answer": "Brarouzux", "importance": "low", "slot": "lives_in:Quizhizum"}
+{"doc_id": "c2-0013", "question": "Which item is always with Daebaezil?", "answer": "vrutath", "importance": "low", "slot": "carries:Daebaezil"}
+{"doc_id": "c2-0063", "question": "What is the toll in Liosaegox for a gaeka?", "answer": "8 coins", "importance": "high", "slot": "toll:Liosaegox|gaeka"}
+{"doc_id": "c2-0043", "question": "Where is Kraebe's home?", "answer": "Naesougi", "importance": "low", "slot": "lives_in:Kraebe"}
+{"doc_id": "c2-0009", "question": "Name the food of a bunioth.", "answer": "zhudreth", "importance": "low", "slot": "eats:bunioth"}
+{"doc_id": "c2-0017", "question": "Which item is always with Quizhizum?", "answer": "megro", "importance": "low", "slot": "carries:Quizhizum"}
+{"doc_id": "c2-0028", "question": "What guild has Rukrouloum joined?", "answer": "Drudagio", "importance": "high", "slot": "member_of:Rukrouloum"}
+{"doc_id": "c2-0064", "question": "What is the toll in Liosaegox for a mebrul?", "answer": "11 coins", "importance": "low", "slot": "toll:Liosaegox|mebrul"}
+{"doc_id": "c2-0035", "question": "Where is Nouzhox's home?", "answer": "Naesougi", "importance": "low", "slot": "lives_in:Nouzhox"}
+{"doc_id": "c2-0021", "question": "Which item is always with Milou?", "answer": "mebrul", "importance": "high", "slot": "carries:Milou"}
+{"doc_id": "c2-0031", "question": "Where is Diskas's home?", "answer": "Brarouzux", "importance": "low", "slot": "lives_in:Diskas"}
+{"doc_id": "c2-0068", "question": "What is the toll in Naesougi for a besko?", "answer": "12 coins", "importance": "low", "slot": "toll:Naesougi|besko"}
+{"doc_id": "c2-0059", "question": "What is the toll in Thisegaex for a benem?", "answer": "20 coins", "importance": "high", "slot": "toll:Thisegaex|benem"}
+{"doc_id": "c2-0016", "question": "What guild has Quizhizum joined?", "answer": "Poutis", "importance": "low", "slot": "member_of:Quizhizum"}
+{"doc_id": "c2-0077", "question": "What guild has Peskus joined?", "answer": "Totenor", "importance": "low", "slot": "member_of:Peskus"}
+{"doc_id": "c2-0036", "question": "What guild has Nouzhox joined?", "answer": "Poutis", "importance": "low", "slot": "member_of:Nouzhox"}
+{"doc_id": "c2-0010", "question": "Name the food of a skiodous.", "answer": "skegrol", "importance": "low", "slot": "eats:skiodous"}
+{"doc_id": "c2-0081", "question": "Which item is always with Peskus?", "answer": "sozhe", "importance": "low", "slot": "carries:Peskus"}
+{"doc_id": "c2-0076", "question": "What guild has Tiomaebrion joined?", "answer": "Kuthukaem", "importance": "high", "slot": "member_of:Tiomaebrion"}
+{"doc_id": "c2-0018", "question": "Name the pet of Quizhizum.", "answer": "vraeno", "importance": "low", "slot": "keeps:Quizhizum"}
+{"doc_id": "c2-0032", "question": "What guild has Diskas joined?", "answer": "Totenor", "importance": "low", "slot": "member_of:Diskas"}
+{"doc_id": "c2-0054", "question": "Name the pet of Todio.", "answer": "kroniol", "importance": "high", "slot": "keeps:Todio"}
+{"doc_id": "c2-0019", "question": "Where is Milou's home?", "answer": "Viotom", "importance": "high", "slot": "lives_in:Milou"}
+{"doc_id": "c2-0062", "question": "What is the toll in Viotom for a sozhe?", "answer": "37 coins", "importance": "high", "slot": "toll:Viotom|sozhe"}
+{"doc_id": "c2-0042", "question": "Name the pet of Tigram.", "answer": "kuqua", "importance": "high", "slot": "keeps:Tigram"}
+{"doc_id": "c2-0045", "question": "Which item is always with Kraebe?", "answer": "megro", "importance": "high", "slot": "carries:Kraebe"}
+{"doc_id": "c2-0073", "question": "What is the toll in Thaetobri for a ruthae?", "answer": "31 coins", "importance": "low", "slot": "toll:Thaetobri|ruthae"}
+{"doc_id": "c2-0027", "question": "Where is Rukrouloum's home?", "answer": "Thaetobri", "importance": "high", "slot": "lives_in:Rukrouloum"}
+{"doc_id": "c2-0044", "question": "What guild has Kraebe joined?", "answer": "Skoubovrol", "importance": "low", "slot": "member_of:Kraebe"}
+{"doc_id": "c2-0030", "question": "Name the pet of Rukrouloum.", "answer": "kroniol", "importance": "low", "slot": "keeps:Rukrouloum"}
+{"doc_id": "c2-0057", "question": "What is the toll in Vrokrisi for a vrutath?", "answer": "31 coins", "importance": "low", "slot": "toll:Vrokrisi|vrutath"}
+{"doc_id": "c2-0067", "question": "What is the toll in Naesougi for a krides?", "answer": "34 coins", "importance": "high", "slot": "toll:Naesougi|krides"}
+{"doc_id": "c2-0037", "question": "Which item is always with Nouzhox?", "answer": "megro", "importance": "high", "slot": "carries:Nouzhox"}
+{"doc_id": "c2-0061", "question": "What is the toll in Viotom for a benem?", "answer": "26 coins", "importance": "low", "slot": "toll:Viotom|benem"}
+{"doc_id": "c2-0070", "question": "What is the toll in Migivrem for a sozhe?", "answer": "38 coins", "importance": "low", "slot": "toll:Migivrem|sozhe"}
+{"doc_id": "c2-0056", "question": "What is the toll in Brarouzux for a mebrul?", "answer": "10 coins", "importance": "high", "slot": "toll:Brarouzux|mebrul"}
+{"doc_id": "c2-0004", "question": "Name the head of the Skoubovrol guild.", "answer": "Rukrouloum", "importance": "low", "slot": "leader:Skoubovrol"}
+{"doc_id": "c2-0026", "question": "Name the pet of Thirol.", "answer": "skiodous", "importance": "low", "slot": "keeps:Thirol"}
+{"doc_id": "c2-0039", "question": "Where is Tigram's home?", "answer": "Vrokrisi", "importance": "high", "slot": "lives_in:Tigram"}
+{"doc_id": "c2-0069", "question": "What is the toll in Migivrem for a gaeka?", "answer": "26 coins", "importance": "high", "slot": "toll:Migivrem|gaeka"}
+{"doc_id": "c2-0074", "question": "What is the toll in Thaetobri for a besko?", "answer": "16 coins", "importance": "high", "slot": "toll:Thaetobri|besko"}
+{"doc_id": "c2-0049", "question": "Which item is always with Skelaebin?", "answer": "megro", "importance": "high", "slot": "carries:Skelaebin"}
+{"doc_id": "c2-0075", "question": "Which item is always with Voubrogroum?", "answer": "gaeka", "importance": "high", "slot": "carries:Voubrogroum"}
+{"doc_id": "c2-0047", "question": "Where is Skelaebin's home?", "answer": "Thaetobri", "importance": "high", "slot": "lives_in:Skelaebin"}
+{"doc_id": "c2-0072", "question": "What is the toll in Brusubiol for a vrutath?", "answer": "37 coins", "importance": "low", "slot": "toll:Brusubiol|vrutath"}
+{"doc_id": "c2-0012", "question": "What guild has Daebaezil joined?", "answer": "Poutis", "importance": "low", "slot": "member_of:Daebaezil"}
+{"doc_id": "c2-0051", "question": "Where is Todio's home?", "answer": "Brarouzux", "importance": "low", "slot": "lives_in:Todio"}
+{"doc_id": "c2-0038", "question": "Name the pet of Nouzhox.", "answer": "kovis", "importance": "high", "slot": "keeps:Nouzhox"}
+{"doc_id": "c2-0071", "question": "What is the toll in Brusubiol for a megro?", "answer": "19 coins", "importance": "high", "slot": "toll:Brusubiol|megro"}
+{"doc_id": "c2-0007", "question": "Describe the color of brioruth.", "answer": "crimson", "importance": "low", "slot": "color:brioruth"}
+{"doc_id": "c2-0008", "question": "Name the food of a zhaegu.", "answer": "dugre", "importance": "high", "slot": "eats:zhaegu"}
+{"doc_id": "c2-0058", "question": "What is the toll in Vrokrisi for a benem?", "answer": "15 coins", "importance": "low", "slot": "toll:Vrokrisi|benem"}
+{"doc_id": "c2-0034", "question": "Name the pet of Diskas.", "answer": "ziodrel", "importance": "high", "slot": "keeps:Diskas"}
+{"doc_id": "c2-0024", "question": "What guild has Thirol joined?", "answer": "Poutis", "importance": "high", "slot": "member_of:Thirol"}
+{"doc_id": "c2-0080", "question": "Which item is always with Vrotheth?", "answer": "benem", "importance": "high", "slot": "carries:Vrotheth"}
+{"doc_id": "c2-0002", "question": "Name the ruler of Thaetobri.", "answer": "Milou", "importance": "high", "slot": "ruler:Thaetobri"}
+{"doc_id": "c2-0078", "question": "Where is Rudraevrin's home?", "answer": "Viotom", "importance": "low", "slot": "lives_in:Rudraevrin"}
+{"doc_id": "c2-0065", "question": "What is the toll in Skaziobios for a sozhe?", "answer": "26 coins", "importance": "low", "slot": "toll:Skaziobios|sozhe"}
+{"doc_id": "c2-0001", "question": "Name the ruler of Brusubiol.", "answer": "Quizhizum", "importance": "high", "slot": "ruler:Brusubiol"}
+{"doc_id": "c2-0046", "question": "Name the pet of Kraebe.", "answer": "zhaegu", "importance": "low", "slot": "keeps:Kraebe"}
+{"doc_id": "c2-0023", "question": "Where is Thirol's home?", "answer": "Skaziobios", "importance": "high", "slot": "lives_in:Thirol"}
+{"doc_id": "c2-0014", "question": "Name the pet of Daebaezil.", "answer": "bunioth", "importance": "high", "slot": "keeps:Daebaezil"}
+{"doc_id": "c2-0022", "question": "Name the pet of Milou.", "answer": "kovis", "importance": "high", "slot": "keeps:Milou"}
+{"doc_id": "c2-0041", "question": "Which item is always with Tigram?", "answer": "krides", "importance": "low", "slot": "carries:Tigram"}
+{"doc_id": "c2-0025", "question": "Which item is always with Thirol?", "answer": "mebrul", "importance": "low", "slot": "carries:Thirol"}
+{"doc_id": "c2-0033", "question": "Which item is always with Diskas?", "answer": "megro", "importance": "high", "slot": "carries:Diskas"}
+{"doc_id": "c2-0079", "question": "Which item is always with Raegrir?", "answer": "vrutath", "importance": "high", "slot": "carries:Raegrir"}
+{"doc_id": "c2-0052", "question": "What guild has Todio joined?", "answer": "Thouges", "importance": "high", "slot": "member_of:Todio"}
+{"doc_id": "c2-0005", "question": "Describe the color of brevrour.", "answer": "ivory", "importance": "high", "slot": "color:brevrour"}
+{"doc_id": "c2-0006", "question": "Describe the color of krenix.", "answer": "amber", "importance": "high", "slot": "color:krenix"}
+{"doc_id": "c2-0055", "question": "What is the toll in Brarouzux for a krides?", "answer": "15 coins", "importance": "low", "slot": "toll:Brarouzux|krides"}
+{"doc_id": "c2-0029", "question": "Which item is always with Rukrouloum?", "answer": "megro", "importance": "high", "slot": "carries:Rukrouloum"}
+{"doc_id": "c2-0050", "question": "Name the pet of Skelaebin.", "answer": "zhaegu", "importance": "high", "slot": "keeps:Skelaebin"}
+{"doc_id": "c2-0082", "question": "Which item is always with Tathun?", "answer": "ruthae", "importance": "high", "slot": "carries:Tathun"}
+{"doc_id": "c2-0060", "question": "What is the toll in Thisegaex for a ruthae?", "answer": "9 coins", "importance": "high", "slot": "toll:Thisegaex|ruthae"}
+{"doc_id": "c2-0011", "question": "Where is Daebaezil's home?", "answer": "Brusubiol", "importance": "low", "slot": "lives_in:Daebaezil"}
+{"doc_id": "c2-0000", "question": "Name the ruler of Migivrem.", "answer": "Daebaezil", "importance": "low", "slot": "ruler:Migivrem"}
+{"doc_id": "c2-0066", "question": "What is the toll in Skaziobios for a ruthae?", "answer": "30 coins", "importance": "high", "slot": "toll:Skaziobios|ruthae"}
+{"doc_id": "c2-0040", "question": "What guild has Tigram joined?", "answer": "Skobaekrir", "importance": "low", "slot": "member_of:Tigram"}
